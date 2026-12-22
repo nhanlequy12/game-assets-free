@@ -6,6 +6,7 @@ Free samples and previews of my game asset packs. The full packs are sold separa
 |---|---|---|
 | **Monsoon Elements**: pixel art effects from a rainy river village, 64x64, Godot 4 scenes + PNG | [Demo with 9 of the 49 effects, watermarked](monsoon-elements-demo) | Not released yet |
 | **Prehistoric Beads**: 122 bead-style 2D sprites: dinosaurs, ice-age animals, people, plants, props, tiles | [Demo with 10 of the 122 assets, watermarked](prehistoric-beads-demo) | Not released yet |
+| **Monsoon Village VFX 3D**: 12 toon effects for Godot 4: wave, lightning, bamboo, firecrackers, torch | [Previews](previews/monsoon-village-3d) | Not released yet |
 
 ![Prehistoric Beads](previews/prehistoric-beads/cover.png)
 
@@ -13,10 +14,14 @@ Free samples and previews of my game asset packs. The full packs are sold separa
 
 ![Free demo effects](previews/monsoon-elements/free-demo.gif)
 
+![Monsoon Village VFX 3D](previews/monsoon-village-3d/cover.png)
+
+![Wave](previews/monsoon-village-3d/1-river_wave_slam.gif)
+
 ## Licence
 
 Each folder has its own `LICENSE.txt`. The demo is for trying out and for prototypes you do not publish. Preview images are for viewing only.
 
 ## AI disclosure
 
-The graphics, code and text in these packs were made with AI: an AI model wrote programs that draw every frame. No image generator was used.
+The graphics, code and text in these packs were made with AI: an AI model wrote the programs that draw every frame and build every mesh. No image generator was used.
