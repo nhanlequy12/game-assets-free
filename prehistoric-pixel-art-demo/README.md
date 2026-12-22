@@ -1,4 +1,4 @@
-# Prehistoric Beads
+# Prehistoric Pixel Art Pack
 
 **This is the free demo: 15 of the 122 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
 
