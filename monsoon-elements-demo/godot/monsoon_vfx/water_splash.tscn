@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://monsoon_vfx/pixel_effect.gd" id="script"]
+[ext_resource type="Shader" path="res://monsoon_vfx/pixel_fx.gdshader" id="shader"]
+[ext_resource type="Texture2D" path="res://monsoon_vfx/sheets/water_splash.png" id="sheet"]
+
+[sub_resource type="ShaderMaterial" id="material"]
+resource_local_to_scene = true
+shader = ExtResource("shader")
+shader_parameter/recolor = true
+shader_parameter/index_sheet = ExtResource("sheet")
+
+[node name="WaterSplash" type="Sprite2D"]
+texture_filter = 1
+material = SubResource("material")
+texture = ExtResource("sheet")
+centered = false
+offset = Vector2(-32, -54)
+hframes = 14
+frame = 4
+script = ExtResource("script")
+frame_ticks = PackedInt32Array(4, 4, 3, 8, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6)
+hit_frame = 3
+loop = false
+monsoon = PackedColorArray(0.0784314, 0.156863, 0.313725, 1, 0.109804, 0.309804, 0.580392, 1, 0.164706, 0.52549, 0.784314, 1, 0.337255, 0.760784, 0.894118, 1, 0.690196, 0.933333, 0.941176, 1, 1, 1, 1, 1)
+dusk = PackedColorArray(0.168627, 0.0862745, 0.270588, 1, 0.345098, 0.160784, 0.490196, 1, 0.592157, 0.258824, 0.647059, 1, 0.866667, 0.435294, 0.690196, 1, 1, 0.721569, 0.721569, 1, 1, 0.956863, 0.886275, 1)
+jade = PackedColorArray(0.0431373, 0.184314, 0.207843, 1, 0.0588235, 0.352941, 0.333333, 1, 0.121569, 0.572549, 0.439216, 1, 0.364706, 0.796078, 0.521569, 1, 0.74902, 0.941176, 0.643137, 1, 0.984314, 1, 0.901961, 1)

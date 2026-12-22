@@ -1,0 +1,19 @@
+# Game Assets: free samples
+
+Free samples and previews of my game asset packs. The full packs are sold separately and are not in this repository.
+
+| Pack | Try it | Status of the full pack |
+|---|---|---|
+| **Monsoon Elements**: pixel art effects from a rainy river village, 64x64, Godot 4 scenes + PNG | [Demo with 9 of the 49 effects, watermarked](monsoon-elements-demo) | Not released yet |
+
+![Monsoon Elements, village effects](previews/monsoon-elements/village.gif)
+
+![Free demo effects](previews/monsoon-elements/free-demo.gif)
+
+## Licence
+
+Each folder has its own `LICENSE.txt`. The demo is for trying out and for prototypes you do not publish. Preview images are for viewing only.
+
+## AI disclosure
+
+The graphics, code and text in these packs were made with AI: an AI model wrote programs that draw every frame. No image generator was used.

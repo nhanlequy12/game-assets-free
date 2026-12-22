@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://monsoon_vfx/pixel_effect.gd" id="script"]
+[ext_resource type="Shader" path="res://monsoon_vfx/pixel_fx.gdshader" id="shader"]
+[ext_resource type="Texture2D" path="res://monsoon_vfx/sheets/lightning_strike.png" id="sheet"]
+
+[sub_resource type="ShaderMaterial" id="material"]
+resource_local_to_scene = true
+shader = ExtResource("shader")
+shader_parameter/recolor = true
+shader_parameter/index_sheet = ExtResource("sheet")
+
+[node name="LightningStrike" type="Sprite2D"]
+texture_filter = 1
+material = SubResource("material")
+texture = ExtResource("sheet")
+centered = false
+offset = Vector2(-32, -54)
+hframes = 13
+frame = 2
+script = ExtResource("script")
+frame_ticks = PackedInt32Array(4, 3, 8, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6)
+hit_frame = 2
+loop = false
+monsoon = PackedColorArray(0.164706, 0.105882, 0.360784, 1, 0.352941, 0.207843, 0.690196, 1, 0.603922, 0.388235, 0.909804, 1, 1, 0.811765, 0.247059, 1, 1, 0.941176, 0.603922, 1, 1, 1, 1, 1)
+dusk = PackedColorArray(0.227451, 0.0588235, 0.219608, 1, 0.541176, 0.109804, 0.305882, 1, 0.85098, 0.227451, 0.298039, 1, 1, 0.541176, 0.235294, 1, 1, 0.847059, 0.45098, 1, 1, 0.984314, 0.901961, 1)
+jade = PackedColorArray(0.0470588, 0.168627, 0.270588, 1, 0.0705882, 0.376471, 0.478431, 1, 0.117647, 0.639216, 0.603922, 1, 0.372549, 0.909804, 0.603922, 1, 0.8, 1, 0.690196, 1, 1, 1, 1, 1)

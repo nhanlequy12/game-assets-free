@@ -1,0 +1,959 @@
+{
+ "pack": "Monsoon Elements (free demo)",
+ "version": "1.0",
+ "effects": [
+  {
+   "name": "water_splash",
+   "frames": 14,
+   "fps": 15,
+   "frame_ticks": [
+    4,
+    4,
+    3,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "hit_frame": 3,
+   "loop": false,
+   "frame_size": 64,
+   "pivot": [
+    32,
+    54
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#142850",
+      "#1c4f94",
+      "#2a86c8",
+      "#56c2e4",
+      "#b0eef0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/water_splash_strip14.png",
+     "sheet_2x": "png/sheets_2x/monsoon/water_splash_2x_strip14.png",
+     "frames": [
+      "png/frames/monsoon/water_splash/water_splash_00.png",
+      "png/frames/monsoon/water_splash/water_splash_01.png",
+      "png/frames/monsoon/water_splash/water_splash_02.png",
+      "png/frames/monsoon/water_splash/water_splash_03.png",
+      "png/frames/monsoon/water_splash/water_splash_04.png",
+      "png/frames/monsoon/water_splash/water_splash_05.png",
+      "png/frames/monsoon/water_splash/water_splash_06.png",
+      "png/frames/monsoon/water_splash/water_splash_07.png",
+      "png/frames/monsoon/water_splash/water_splash_08.png",
+      "png/frames/monsoon/water_splash/water_splash_09.png",
+      "png/frames/monsoon/water_splash/water_splash_10.png",
+      "png/frames/monsoon/water_splash/water_splash_11.png",
+      "png/frames/monsoon/water_splash/water_splash_12.png",
+      "png/frames/monsoon/water_splash/water_splash_13.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0b2f35",
+      "#0f5a55",
+      "#1f9270",
+      "#5dcb85",
+      "#bff0a4",
+      "#fbffe6"
+     ],
+     "sheet": "png/sheets/jade/water_splash_strip14.png",
+     "sheet_2x": "png/sheets_2x/jade/water_splash_2x_strip14.png",
+     "frames": [
+      "png/frames/jade/water_splash/water_splash_00.png",
+      "png/frames/jade/water_splash/water_splash_01.png",
+      "png/frames/jade/water_splash/water_splash_02.png",
+      "png/frames/jade/water_splash/water_splash_03.png",
+      "png/frames/jade/water_splash/water_splash_04.png",
+      "png/frames/jade/water_splash/water_splash_05.png",
+      "png/frames/jade/water_splash/water_splash_06.png",
+      "png/frames/jade/water_splash/water_splash_07.png",
+      "png/frames/jade/water_splash/water_splash_08.png",
+      "png/frames/jade/water_splash/water_splash_09.png",
+      "png/frames/jade/water_splash/water_splash_10.png",
+      "png/frames/jade/water_splash/water_splash_11.png",
+      "png/frames/jade/water_splash/water_splash_12.png",
+      "png/frames/jade/water_splash/water_splash_13.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#2b1645",
+      "#58297d",
+      "#9742a5",
+      "#dd6fb0",
+      "#ffb8b8",
+      "#fff4e2"
+     ],
+     "sheet": "png/sheets/dusk/water_splash_strip14.png",
+     "sheet_2x": "png/sheets_2x/dusk/water_splash_2x_strip14.png",
+     "frames": [
+      "png/frames/dusk/water_splash/water_splash_00.png",
+      "png/frames/dusk/water_splash/water_splash_01.png",
+      "png/frames/dusk/water_splash/water_splash_02.png",
+      "png/frames/dusk/water_splash/water_splash_03.png",
+      "png/frames/dusk/water_splash/water_splash_04.png",
+      "png/frames/dusk/water_splash/water_splash_05.png",
+      "png/frames/dusk/water_splash/water_splash_06.png",
+      "png/frames/dusk/water_splash/water_splash_07.png",
+      "png/frames/dusk/water_splash/water_splash_08.png",
+      "png/frames/dusk/water_splash/water_splash_09.png",
+      "png/frames/dusk/water_splash/water_splash_10.png",
+      "png/frames/dusk/water_splash/water_splash_11.png",
+      "png/frames/dusk/water_splash/water_splash_12.png",
+      "png/frames/dusk/water_splash/water_splash_13.png"
+     ]
+    }
+   },
+   "gif": "gif/water_splash.gif"
+  },
+  {
+   "name": "water_bolt",
+   "frames": 12,
+   "fps": 15,
+   "frame_ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "hit_frame": -1,
+   "loop": true,
+   "frame_size": 64,
+   "pivot": [
+    43,
+    32
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#142850",
+      "#1c4f94",
+      "#2a86c8",
+      "#56c2e4",
+      "#b0eef0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/water_bolt_strip12.png",
+     "sheet_2x": "png/sheets_2x/monsoon/water_bolt_2x_strip12.png",
+     "frames": [
+      "png/frames/monsoon/water_bolt/water_bolt_00.png",
+      "png/frames/monsoon/water_bolt/water_bolt_01.png",
+      "png/frames/monsoon/water_bolt/water_bolt_02.png",
+      "png/frames/monsoon/water_bolt/water_bolt_03.png",
+      "png/frames/monsoon/water_bolt/water_bolt_04.png",
+      "png/frames/monsoon/water_bolt/water_bolt_05.png",
+      "png/frames/monsoon/water_bolt/water_bolt_06.png",
+      "png/frames/monsoon/water_bolt/water_bolt_07.png",
+      "png/frames/monsoon/water_bolt/water_bolt_08.png",
+      "png/frames/monsoon/water_bolt/water_bolt_09.png",
+      "png/frames/monsoon/water_bolt/water_bolt_10.png",
+      "png/frames/monsoon/water_bolt/water_bolt_11.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0b2f35",
+      "#0f5a55",
+      "#1f9270",
+      "#5dcb85",
+      "#bff0a4",
+      "#fbffe6"
+     ],
+     "sheet": "png/sheets/jade/water_bolt_strip12.png",
+     "sheet_2x": "png/sheets_2x/jade/water_bolt_2x_strip12.png",
+     "frames": [
+      "png/frames/jade/water_bolt/water_bolt_00.png",
+      "png/frames/jade/water_bolt/water_bolt_01.png",
+      "png/frames/jade/water_bolt/water_bolt_02.png",
+      "png/frames/jade/water_bolt/water_bolt_03.png",
+      "png/frames/jade/water_bolt/water_bolt_04.png",
+      "png/frames/jade/water_bolt/water_bolt_05.png",
+      "png/frames/jade/water_bolt/water_bolt_06.png",
+      "png/frames/jade/water_bolt/water_bolt_07.png",
+      "png/frames/jade/water_bolt/water_bolt_08.png",
+      "png/frames/jade/water_bolt/water_bolt_09.png",
+      "png/frames/jade/water_bolt/water_bolt_10.png",
+      "png/frames/jade/water_bolt/water_bolt_11.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#2b1645",
+      "#58297d",
+      "#9742a5",
+      "#dd6fb0",
+      "#ffb8b8",
+      "#fff4e2"
+     ],
+     "sheet": "png/sheets/dusk/water_bolt_strip12.png",
+     "sheet_2x": "png/sheets_2x/dusk/water_bolt_2x_strip12.png",
+     "frames": [
+      "png/frames/dusk/water_bolt/water_bolt_00.png",
+      "png/frames/dusk/water_bolt/water_bolt_01.png",
+      "png/frames/dusk/water_bolt/water_bolt_02.png",
+      "png/frames/dusk/water_bolt/water_bolt_03.png",
+      "png/frames/dusk/water_bolt/water_bolt_04.png",
+      "png/frames/dusk/water_bolt/water_bolt_05.png",
+      "png/frames/dusk/water_bolt/water_bolt_06.png",
+      "png/frames/dusk/water_bolt/water_bolt_07.png",
+      "png/frames/dusk/water_bolt/water_bolt_08.png",
+      "png/frames/dusk/water_bolt/water_bolt_09.png",
+      "png/frames/dusk/water_bolt/water_bolt_10.png",
+      "png/frames/dusk/water_bolt/water_bolt_11.png"
+     ]
+    }
+   },
+   "gif": "gif/water_bolt.gif"
+  },
+  {
+   "name": "water_hit",
+   "frames": 9,
+   "fps": 16,
+   "frame_ticks": [
+    3,
+    8,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6
+   ],
+   "hit_frame": 1,
+   "loop": false,
+   "frame_size": 64,
+   "pivot": [
+    28,
+    32
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#142850",
+      "#1c4f94",
+      "#2a86c8",
+      "#56c2e4",
+      "#b0eef0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/water_hit_strip9.png",
+     "sheet_2x": "png/sheets_2x/monsoon/water_hit_2x_strip9.png",
+     "frames": [
+      "png/frames/monsoon/water_hit/water_hit_00.png",
+      "png/frames/monsoon/water_hit/water_hit_01.png",
+      "png/frames/monsoon/water_hit/water_hit_02.png",
+      "png/frames/monsoon/water_hit/water_hit_03.png",
+      "png/frames/monsoon/water_hit/water_hit_04.png",
+      "png/frames/monsoon/water_hit/water_hit_05.png",
+      "png/frames/monsoon/water_hit/water_hit_06.png",
+      "png/frames/monsoon/water_hit/water_hit_07.png",
+      "png/frames/monsoon/water_hit/water_hit_08.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0b2f35",
+      "#0f5a55",
+      "#1f9270",
+      "#5dcb85",
+      "#bff0a4",
+      "#fbffe6"
+     ],
+     "sheet": "png/sheets/jade/water_hit_strip9.png",
+     "sheet_2x": "png/sheets_2x/jade/water_hit_2x_strip9.png",
+     "frames": [
+      "png/frames/jade/water_hit/water_hit_00.png",
+      "png/frames/jade/water_hit/water_hit_01.png",
+      "png/frames/jade/water_hit/water_hit_02.png",
+      "png/frames/jade/water_hit/water_hit_03.png",
+      "png/frames/jade/water_hit/water_hit_04.png",
+      "png/frames/jade/water_hit/water_hit_05.png",
+      "png/frames/jade/water_hit/water_hit_06.png",
+      "png/frames/jade/water_hit/water_hit_07.png",
+      "png/frames/jade/water_hit/water_hit_08.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#2b1645",
+      "#58297d",
+      "#9742a5",
+      "#dd6fb0",
+      "#ffb8b8",
+      "#fff4e2"
+     ],
+     "sheet": "png/sheets/dusk/water_hit_strip9.png",
+     "sheet_2x": "png/sheets_2x/dusk/water_hit_2x_strip9.png",
+     "frames": [
+      "png/frames/dusk/water_hit/water_hit_00.png",
+      "png/frames/dusk/water_hit/water_hit_01.png",
+      "png/frames/dusk/water_hit/water_hit_02.png",
+      "png/frames/dusk/water_hit/water_hit_03.png",
+      "png/frames/dusk/water_hit/water_hit_04.png",
+      "png/frames/dusk/water_hit/water_hit_05.png",
+      "png/frames/dusk/water_hit/water_hit_06.png",
+      "png/frames/dusk/water_hit/water_hit_07.png",
+      "png/frames/dusk/water_hit/water_hit_08.png"
+     ]
+    }
+   },
+   "gif": "gif/water_hit.gif"
+  },
+  {
+   "name": "rain_splash",
+   "frames": 18,
+   "fps": 15,
+   "frame_ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "hit_frame": -1,
+   "loop": true,
+   "frame_size": 64,
+   "pivot": [
+    32,
+    54
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#142850",
+      "#1c4f94",
+      "#2a86c8",
+      "#56c2e4",
+      "#b0eef0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/rain_splash_strip18.png",
+     "sheet_2x": "png/sheets_2x/monsoon/rain_splash_2x_strip18.png",
+     "frames": [
+      "png/frames/monsoon/rain_splash/rain_splash_00.png",
+      "png/frames/monsoon/rain_splash/rain_splash_01.png",
+      "png/frames/monsoon/rain_splash/rain_splash_02.png",
+      "png/frames/monsoon/rain_splash/rain_splash_03.png",
+      "png/frames/monsoon/rain_splash/rain_splash_04.png",
+      "png/frames/monsoon/rain_splash/rain_splash_05.png",
+      "png/frames/monsoon/rain_splash/rain_splash_06.png",
+      "png/frames/monsoon/rain_splash/rain_splash_07.png",
+      "png/frames/monsoon/rain_splash/rain_splash_08.png",
+      "png/frames/monsoon/rain_splash/rain_splash_09.png",
+      "png/frames/monsoon/rain_splash/rain_splash_10.png",
+      "png/frames/monsoon/rain_splash/rain_splash_11.png",
+      "png/frames/monsoon/rain_splash/rain_splash_12.png",
+      "png/frames/monsoon/rain_splash/rain_splash_13.png",
+      "png/frames/monsoon/rain_splash/rain_splash_14.png",
+      "png/frames/monsoon/rain_splash/rain_splash_15.png",
+      "png/frames/monsoon/rain_splash/rain_splash_16.png",
+      "png/frames/monsoon/rain_splash/rain_splash_17.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0b2f35",
+      "#0f5a55",
+      "#1f9270",
+      "#5dcb85",
+      "#bff0a4",
+      "#fbffe6"
+     ],
+     "sheet": "png/sheets/jade/rain_splash_strip18.png",
+     "sheet_2x": "png/sheets_2x/jade/rain_splash_2x_strip18.png",
+     "frames": [
+      "png/frames/jade/rain_splash/rain_splash_00.png",
+      "png/frames/jade/rain_splash/rain_splash_01.png",
+      "png/frames/jade/rain_splash/rain_splash_02.png",
+      "png/frames/jade/rain_splash/rain_splash_03.png",
+      "png/frames/jade/rain_splash/rain_splash_04.png",
+      "png/frames/jade/rain_splash/rain_splash_05.png",
+      "png/frames/jade/rain_splash/rain_splash_06.png",
+      "png/frames/jade/rain_splash/rain_splash_07.png",
+      "png/frames/jade/rain_splash/rain_splash_08.png",
+      "png/frames/jade/rain_splash/rain_splash_09.png",
+      "png/frames/jade/rain_splash/rain_splash_10.png",
+      "png/frames/jade/rain_splash/rain_splash_11.png",
+      "png/frames/jade/rain_splash/rain_splash_12.png",
+      "png/frames/jade/rain_splash/rain_splash_13.png",
+      "png/frames/jade/rain_splash/rain_splash_14.png",
+      "png/frames/jade/rain_splash/rain_splash_15.png",
+      "png/frames/jade/rain_splash/rain_splash_16.png",
+      "png/frames/jade/rain_splash/rain_splash_17.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#2b1645",
+      "#58297d",
+      "#9742a5",
+      "#dd6fb0",
+      "#ffb8b8",
+      "#fff4e2"
+     ],
+     "sheet": "png/sheets/dusk/rain_splash_strip18.png",
+     "sheet_2x": "png/sheets_2x/dusk/rain_splash_2x_strip18.png",
+     "frames": [
+      "png/frames/dusk/rain_splash/rain_splash_00.png",
+      "png/frames/dusk/rain_splash/rain_splash_01.png",
+      "png/frames/dusk/rain_splash/rain_splash_02.png",
+      "png/frames/dusk/rain_splash/rain_splash_03.png",
+      "png/frames/dusk/rain_splash/rain_splash_04.png",
+      "png/frames/dusk/rain_splash/rain_splash_05.png",
+      "png/frames/dusk/rain_splash/rain_splash_06.png",
+      "png/frames/dusk/rain_splash/rain_splash_07.png",
+      "png/frames/dusk/rain_splash/rain_splash_08.png",
+      "png/frames/dusk/rain_splash/rain_splash_09.png",
+      "png/frames/dusk/rain_splash/rain_splash_10.png",
+      "png/frames/dusk/rain_splash/rain_splash_11.png",
+      "png/frames/dusk/rain_splash/rain_splash_12.png",
+      "png/frames/dusk/rain_splash/rain_splash_13.png",
+      "png/frames/dusk/rain_splash/rain_splash_14.png",
+      "png/frames/dusk/rain_splash/rain_splash_15.png",
+      "png/frames/dusk/rain_splash/rain_splash_16.png",
+      "png/frames/dusk/rain_splash/rain_splash_17.png"
+     ]
+    }
+   },
+   "gif": "gif/rain_splash.gif"
+  },
+  {
+   "name": "fire_bolt",
+   "frames": 12,
+   "fps": 15,
+   "frame_ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "hit_frame": -1,
+   "loop": true,
+   "frame_size": 64,
+   "pivot": [
+    40,
+    32
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#4a1420",
+      "#b3261e",
+      "#ee5a1c",
+      "#ffa62b",
+      "#ffe07a"
+     ],
+     "sheet": "png/sheets/monsoon/fire_bolt_strip12.png",
+     "sheet_2x": "png/sheets_2x/monsoon/fire_bolt_2x_strip12.png",
+     "frames": [
+      "png/frames/monsoon/fire_bolt/fire_bolt_00.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_01.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_02.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_03.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_04.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_05.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_06.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_07.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_08.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_09.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_10.png",
+      "png/frames/monsoon/fire_bolt/fire_bolt_11.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0b2f35",
+      "#0d6650",
+      "#27a85a",
+      "#8be05a",
+      "#eaffb0"
+     ],
+     "sheet": "png/sheets/jade/fire_bolt_strip12.png",
+     "sheet_2x": "png/sheets_2x/jade/fire_bolt_2x_strip12.png",
+     "frames": [
+      "png/frames/jade/fire_bolt/fire_bolt_00.png",
+      "png/frames/jade/fire_bolt/fire_bolt_01.png",
+      "png/frames/jade/fire_bolt/fire_bolt_02.png",
+      "png/frames/jade/fire_bolt/fire_bolt_03.png",
+      "png/frames/jade/fire_bolt/fire_bolt_04.png",
+      "png/frames/jade/fire_bolt/fire_bolt_05.png",
+      "png/frames/jade/fire_bolt/fire_bolt_06.png",
+      "png/frames/jade/fire_bolt/fire_bolt_07.png",
+      "png/frames/jade/fire_bolt/fire_bolt_08.png",
+      "png/frames/jade/fire_bolt/fire_bolt_09.png",
+      "png/frames/jade/fire_bolt/fire_bolt_10.png",
+      "png/frames/jade/fire_bolt/fire_bolt_11.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#24103f",
+      "#5b1f8f",
+      "#a13ad0",
+      "#ec74d8",
+      "#ffd3e6"
+     ],
+     "sheet": "png/sheets/dusk/fire_bolt_strip12.png",
+     "sheet_2x": "png/sheets_2x/dusk/fire_bolt_2x_strip12.png",
+     "frames": [
+      "png/frames/dusk/fire_bolt/fire_bolt_00.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_01.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_02.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_03.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_04.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_05.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_06.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_07.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_08.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_09.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_10.png",
+      "png/frames/dusk/fire_bolt/fire_bolt_11.png"
+     ]
+    }
+   },
+   "gif": "gif/fire_bolt.gif"
+  },
+  {
+   "name": "fire_hit",
+   "frames": 10,
+   "fps": 16,
+   "frame_ticks": [
+    3,
+    8,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6
+   ],
+   "hit_frame": 1,
+   "loop": false,
+   "frame_size": 64,
+   "pivot": [
+    32,
+    32
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#4a1420",
+      "#b3261e",
+      "#ee5a1c",
+      "#ffa62b",
+      "#ffe07a"
+     ],
+     "sheet": "png/sheets/monsoon/fire_hit_strip10.png",
+     "sheet_2x": "png/sheets_2x/monsoon/fire_hit_2x_strip10.png",
+     "frames": [
+      "png/frames/monsoon/fire_hit/fire_hit_00.png",
+      "png/frames/monsoon/fire_hit/fire_hit_01.png",
+      "png/frames/monsoon/fire_hit/fire_hit_02.png",
+      "png/frames/monsoon/fire_hit/fire_hit_03.png",
+      "png/frames/monsoon/fire_hit/fire_hit_04.png",
+      "png/frames/monsoon/fire_hit/fire_hit_05.png",
+      "png/frames/monsoon/fire_hit/fire_hit_06.png",
+      "png/frames/monsoon/fire_hit/fire_hit_07.png",
+      "png/frames/monsoon/fire_hit/fire_hit_08.png",
+      "png/frames/monsoon/fire_hit/fire_hit_09.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0b2f35",
+      "#0d6650",
+      "#27a85a",
+      "#8be05a",
+      "#eaffb0"
+     ],
+     "sheet": "png/sheets/jade/fire_hit_strip10.png",
+     "sheet_2x": "png/sheets_2x/jade/fire_hit_2x_strip10.png",
+     "frames": [
+      "png/frames/jade/fire_hit/fire_hit_00.png",
+      "png/frames/jade/fire_hit/fire_hit_01.png",
+      "png/frames/jade/fire_hit/fire_hit_02.png",
+      "png/frames/jade/fire_hit/fire_hit_03.png",
+      "png/frames/jade/fire_hit/fire_hit_04.png",
+      "png/frames/jade/fire_hit/fire_hit_05.png",
+      "png/frames/jade/fire_hit/fire_hit_06.png",
+      "png/frames/jade/fire_hit/fire_hit_07.png",
+      "png/frames/jade/fire_hit/fire_hit_08.png",
+      "png/frames/jade/fire_hit/fire_hit_09.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#24103f",
+      "#5b1f8f",
+      "#a13ad0",
+      "#ec74d8",
+      "#ffd3e6"
+     ],
+     "sheet": "png/sheets/dusk/fire_hit_strip10.png",
+     "sheet_2x": "png/sheets_2x/dusk/fire_hit_2x_strip10.png",
+     "frames": [
+      "png/frames/dusk/fire_hit/fire_hit_00.png",
+      "png/frames/dusk/fire_hit/fire_hit_01.png",
+      "png/frames/dusk/fire_hit/fire_hit_02.png",
+      "png/frames/dusk/fire_hit/fire_hit_03.png",
+      "png/frames/dusk/fire_hit/fire_hit_04.png",
+      "png/frames/dusk/fire_hit/fire_hit_05.png",
+      "png/frames/dusk/fire_hit/fire_hit_06.png",
+      "png/frames/dusk/fire_hit/fire_hit_07.png",
+      "png/frames/dusk/fire_hit/fire_hit_08.png",
+      "png/frames/dusk/fire_hit/fire_hit_09.png"
+     ]
+    }
+   },
+   "gif": "gif/fire_hit.gif"
+  },
+  {
+   "name": "lightning_strike",
+   "frames": 13,
+   "fps": 15,
+   "frame_ticks": [
+    4,
+    3,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6
+   ],
+   "hit_frame": 2,
+   "loop": false,
+   "frame_size": 64,
+   "pivot": [
+    32,
+    54
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#2a1b5c",
+      "#5a35b0",
+      "#9a63e8",
+      "#ffcf3f",
+      "#fff09a",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/lightning_strike_strip13.png",
+     "sheet_2x": "png/sheets_2x/monsoon/lightning_strike_2x_strip13.png",
+     "frames": [
+      "png/frames/monsoon/lightning_strike/lightning_strike_00.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_01.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_02.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_03.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_04.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_05.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_06.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_07.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_08.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_09.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_10.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_11.png",
+      "png/frames/monsoon/lightning_strike/lightning_strike_12.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0c2b45",
+      "#12607a",
+      "#1ea39a",
+      "#5fe89a",
+      "#ccffb0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/jade/lightning_strike_strip13.png",
+     "sheet_2x": "png/sheets_2x/jade/lightning_strike_2x_strip13.png",
+     "frames": [
+      "png/frames/jade/lightning_strike/lightning_strike_00.png",
+      "png/frames/jade/lightning_strike/lightning_strike_01.png",
+      "png/frames/jade/lightning_strike/lightning_strike_02.png",
+      "png/frames/jade/lightning_strike/lightning_strike_03.png",
+      "png/frames/jade/lightning_strike/lightning_strike_04.png",
+      "png/frames/jade/lightning_strike/lightning_strike_05.png",
+      "png/frames/jade/lightning_strike/lightning_strike_06.png",
+      "png/frames/jade/lightning_strike/lightning_strike_07.png",
+      "png/frames/jade/lightning_strike/lightning_strike_08.png",
+      "png/frames/jade/lightning_strike/lightning_strike_09.png",
+      "png/frames/jade/lightning_strike/lightning_strike_10.png",
+      "png/frames/jade/lightning_strike/lightning_strike_11.png",
+      "png/frames/jade/lightning_strike/lightning_strike_12.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#3a0f38",
+      "#8a1c4e",
+      "#d93a4c",
+      "#ff8a3c",
+      "#ffd873",
+      "#fffbe6"
+     ],
+     "sheet": "png/sheets/dusk/lightning_strike_strip13.png",
+     "sheet_2x": "png/sheets_2x/dusk/lightning_strike_2x_strip13.png",
+     "frames": [
+      "png/frames/dusk/lightning_strike/lightning_strike_00.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_01.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_02.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_03.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_04.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_05.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_06.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_07.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_08.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_09.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_10.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_11.png",
+      "png/frames/dusk/lightning_strike/lightning_strike_12.png"
+     ]
+    }
+   },
+   "gif": "gif/lightning_strike.gif"
+  },
+  {
+   "name": "thunder_orb",
+   "frames": 12,
+   "fps": 14,
+   "frame_ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "hit_frame": -1,
+   "loop": true,
+   "frame_size": 64,
+   "pivot": [
+    32,
+    32
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#2a1b5c",
+      "#5a35b0",
+      "#9a63e8",
+      "#ffcf3f",
+      "#fff09a",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/thunder_orb_strip12.png",
+     "sheet_2x": "png/sheets_2x/monsoon/thunder_orb_2x_strip12.png",
+     "frames": [
+      "png/frames/monsoon/thunder_orb/thunder_orb_00.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_01.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_02.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_03.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_04.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_05.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_06.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_07.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_08.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_09.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_10.png",
+      "png/frames/monsoon/thunder_orb/thunder_orb_11.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0c2b45",
+      "#12607a",
+      "#1ea39a",
+      "#5fe89a",
+      "#ccffb0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/jade/thunder_orb_strip12.png",
+     "sheet_2x": "png/sheets_2x/jade/thunder_orb_2x_strip12.png",
+     "frames": [
+      "png/frames/jade/thunder_orb/thunder_orb_00.png",
+      "png/frames/jade/thunder_orb/thunder_orb_01.png",
+      "png/frames/jade/thunder_orb/thunder_orb_02.png",
+      "png/frames/jade/thunder_orb/thunder_orb_03.png",
+      "png/frames/jade/thunder_orb/thunder_orb_04.png",
+      "png/frames/jade/thunder_orb/thunder_orb_05.png",
+      "png/frames/jade/thunder_orb/thunder_orb_06.png",
+      "png/frames/jade/thunder_orb/thunder_orb_07.png",
+      "png/frames/jade/thunder_orb/thunder_orb_08.png",
+      "png/frames/jade/thunder_orb/thunder_orb_09.png",
+      "png/frames/jade/thunder_orb/thunder_orb_10.png",
+      "png/frames/jade/thunder_orb/thunder_orb_11.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#3a0f38",
+      "#8a1c4e",
+      "#d93a4c",
+      "#ff8a3c",
+      "#ffd873",
+      "#fffbe6"
+     ],
+     "sheet": "png/sheets/dusk/thunder_orb_strip12.png",
+     "sheet_2x": "png/sheets_2x/dusk/thunder_orb_2x_strip12.png",
+     "frames": [
+      "png/frames/dusk/thunder_orb/thunder_orb_00.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_01.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_02.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_03.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_04.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_05.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_06.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_07.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_08.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_09.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_10.png",
+      "png/frames/dusk/thunder_orb/thunder_orb_11.png"
+     ]
+    }
+   },
+   "gif": "gif/thunder_orb.gif"
+  },
+  {
+   "name": "spark_hit",
+   "frames": 7,
+   "fps": 16,
+   "frame_ticks": [
+    4,
+    3,
+    8,
+    4,
+    4,
+    5,
+    6
+   ],
+   "hit_frame": 2,
+   "loop": false,
+   "frame_size": 64,
+   "pivot": [
+    32,
+    32
+   ],
+   "palettes": {
+    "monsoon": {
+     "colors": [
+      "#2a1b5c",
+      "#5a35b0",
+      "#9a63e8",
+      "#ffcf3f",
+      "#fff09a",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/monsoon/spark_hit_strip7.png",
+     "sheet_2x": "png/sheets_2x/monsoon/spark_hit_2x_strip7.png",
+     "frames": [
+      "png/frames/monsoon/spark_hit/spark_hit_00.png",
+      "png/frames/monsoon/spark_hit/spark_hit_01.png",
+      "png/frames/monsoon/spark_hit/spark_hit_02.png",
+      "png/frames/monsoon/spark_hit/spark_hit_03.png",
+      "png/frames/monsoon/spark_hit/spark_hit_04.png",
+      "png/frames/monsoon/spark_hit/spark_hit_05.png",
+      "png/frames/monsoon/spark_hit/spark_hit_06.png"
+     ]
+    },
+    "jade": {
+     "colors": [
+      "#0c2b45",
+      "#12607a",
+      "#1ea39a",
+      "#5fe89a",
+      "#ccffb0",
+      "#ffffff"
+     ],
+     "sheet": "png/sheets/jade/spark_hit_strip7.png",
+     "sheet_2x": "png/sheets_2x/jade/spark_hit_2x_strip7.png",
+     "frames": [
+      "png/frames/jade/spark_hit/spark_hit_00.png",
+      "png/frames/jade/spark_hit/spark_hit_01.png",
+      "png/frames/jade/spark_hit/spark_hit_02.png",
+      "png/frames/jade/spark_hit/spark_hit_03.png",
+      "png/frames/jade/spark_hit/spark_hit_04.png",
+      "png/frames/jade/spark_hit/spark_hit_05.png",
+      "png/frames/jade/spark_hit/spark_hit_06.png"
+     ]
+    },
+    "dusk": {
+     "colors": [
+      "#3a0f38",
+      "#8a1c4e",
+      "#d93a4c",
+      "#ff8a3c",
+      "#ffd873",
+      "#fffbe6"
+     ],
+     "sheet": "png/sheets/dusk/spark_hit_strip7.png",
+     "sheet_2x": "png/sheets_2x/dusk/spark_hit_2x_strip7.png",
+     "frames": [
+      "png/frames/dusk/spark_hit/spark_hit_00.png",
+      "png/frames/dusk/spark_hit/spark_hit_01.png",
+      "png/frames/dusk/spark_hit/spark_hit_02.png",
+      "png/frames/dusk/spark_hit/spark_hit_03.png",
+      "png/frames/dusk/spark_hit/spark_hit_04.png",
+      "png/frames/dusk/spark_hit/spark_hit_05.png",
+      "png/frames/dusk/spark_hit/spark_hit_06.png"
+     ]
+    }
+   },
+   "gif": "gif/spark_hit.gif"
+  }
+ ]
+}
