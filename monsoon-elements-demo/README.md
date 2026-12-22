@@ -101,4 +101,4 @@ The graphics, code and text were made with an AI model (Claude): it wrote progra
 
 ## Licence
 
-Free to try, also in prototypes that you do not publish. Not for released games or other published work. You may not remove or hide the watermark, by hand or with AI or other tools. The full pack may be used in unlimited personal and commercial projects. See `LICENSE.txt`.
+Free to try, also in prototypes that you do not publish. Not for released games or other published work. You may not remove or hide the watermark, by hand or with AI or other tools, train AI on the files, or use AI to copy them. The full pack may be used in unlimited personal and commercial projects. See `LICENSE.txt`.
