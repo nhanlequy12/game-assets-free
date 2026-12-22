@@ -1,0 +1,15 @@
+{
+ "image": "ginkgo_tree.png",
+ "frame_width": 89,
+ "frame_height": 110,
+ "ground_x": 46,
+ "ground_y": 106,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 7,
+   "loop": true
+  }
+ }
+}

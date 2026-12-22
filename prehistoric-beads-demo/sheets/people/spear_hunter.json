@@ -1,113 +1,81 @@
 {
-  "image": "spear_hunter.png",
-  "frames": {
-    "stand": {
-      "x": 0,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "run0": {
-      "x": 264,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "run1": {
-      "x": 528,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "run2": {
-      "x": 792,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "jump": {
-      "x": 1056,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "act0": {
-      "x": 1320,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "act1": {
-      "x": 1584,
-      "y": 0,
-      "w": 264,
-      "h": 208
-    },
-    "stand-left": {
-      "x": 0,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    },
-    "run0-left": {
-      "x": 264,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    },
-    "run1-left": {
-      "x": 528,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    },
-    "run2-left": {
-      "x": 792,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    },
-    "jump-left": {
-      "x": 1056,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    },
-    "act0-left": {
-      "x": 1320,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    },
-    "act1-left": {
-      "x": 1584,
-      "y": 208,
-      "w": 264,
-      "h": 208
-    }
+ "image": "spear_hunter.png",
+ "frame_width": 67,
+ "frame_height": 55,
+ "ground_x": 30,
+ "ground_y": 51,
+ "animations": {
+  "stand": {
+   "row": 0,
+   "frames": 16,
+   "fps": 8,
+   "loop": true
   },
-  "animations": {
-    "stand": [
-      "stand"
-    ],
-    "run": [
-      "run0",
-      "run1",
-      "run2",
-      "run1"
-    ],
-    "jump": [
-      "jump"
-    ],
-    "act": [
-      "act0",
-      "act1"
-    ]
+  "breathe": {
+   "row": 1,
+   "frames": 10,
+   "fps": 7,
+   "loop": true
   },
-  "fps": {
-    "stand": 8,
-    "run": 8,
-    "jump": 8,
-    "act": 4
+  "walk": {
+   "row": 2,
+   "frames": 12,
+   "fps": 12,
+   "loop": true
+  },
+  "run": {
+   "row": 3,
+   "frames": 10,
+   "fps": 14,
+   "loop": true
+  },
+  "jump": {
+   "row": 4,
+   "frames": 12,
+   "fps": 12,
+   "loop": false
+  },
+  "lie": {
+   "row": 5,
+   "frames": 12,
+   "fps": 9,
+   "loop": false
+  },
+  "sleep": {
+   "row": 6,
+   "frames": 10,
+   "fps": 5,
+   "loop": true
+  },
+  "attack1": {
+   "row": 7,
+   "frames": 14,
+   "fps": 14,
+   "loop": false
+  },
+  "attack2": {
+   "row": 8,
+   "frames": 14,
+   "fps": 14,
+   "loop": false
+  },
+  "eat": {
+   "row": 9,
+   "frames": 24,
+   "fps": 10,
+   "loop": false
+  },
+  "alert": {
+   "row": 10,
+   "frames": 18,
+   "fps": 10,
+   "loop": false
+  },
+  "act": {
+   "row": 11,
+   "frames": 16,
+   "fps": 10,
+   "loop": true
   }
+ }
 }

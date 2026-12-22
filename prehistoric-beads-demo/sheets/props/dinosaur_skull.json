@@ -1,19 +1,15 @@
 {
-  "image": "dinosaur_skull.png",
-  "frames": {
-    "idle": {
-      "x": 0,
-      "y": 0,
-      "w": 224,
-      "h": 160
-    }
-  },
-  "animations": {
-    "idle": [
-      "idle"
-    ]
-  },
-  "fps": {
-    "idle": 2
+ "image": "dinosaur_skull.png",
+ "frame_width": 49,
+ "frame_height": 37,
+ "ground_x": 25,
+ "ground_y": 33,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 1,
+   "fps": 1,
+   "loop": true
   }
+ }
 }

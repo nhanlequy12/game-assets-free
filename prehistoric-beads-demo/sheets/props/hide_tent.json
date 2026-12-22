@@ -1,19 +1,15 @@
 {
-  "image": "hide_tent.png",
-  "frames": {
-    "idle": {
-      "x": 0,
-      "y": 0,
-      "w": 272,
-      "h": 208
-    }
-  },
-  "animations": {
-    "idle": [
-      "idle"
-    ]
-  },
-  "fps": {
-    "idle": 2
+ "image": "hide_tent.png",
+ "frame_width": 67,
+ "frame_height": 68,
+ "ground_x": 35,
+ "ground_y": 62,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 7,
+   "loop": true
   }
+ }
 }

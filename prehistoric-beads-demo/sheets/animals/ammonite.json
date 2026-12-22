@@ -1,97 +1,75 @@
 {
-  "image": "ammonite.png",
-  "frames": {
-    "stand": {
-      "x": 0,
-      "y": 0,
-      "w": 328,
-      "h": 216
-    },
-    "swim0": {
-      "x": 328,
-      "y": 0,
-      "w": 328,
-      "h": 216
-    },
-    "swim1": {
-      "x": 656,
-      "y": 0,
-      "w": 328,
-      "h": 216
-    },
-    "swim2": {
-      "x": 984,
-      "y": 0,
-      "w": 328,
-      "h": 216
-    },
-    "eat0": {
-      "x": 1312,
-      "y": 0,
-      "w": 328,
-      "h": 216
-    },
-    "eat1": {
-      "x": 1640,
-      "y": 0,
-      "w": 328,
-      "h": 216
-    },
-    "stand-left": {
-      "x": 0,
-      "y": 216,
-      "w": 328,
-      "h": 216
-    },
-    "swim0-left": {
-      "x": 328,
-      "y": 216,
-      "w": 328,
-      "h": 216
-    },
-    "swim1-left": {
-      "x": 656,
-      "y": 216,
-      "w": 328,
-      "h": 216
-    },
-    "swim2-left": {
-      "x": 984,
-      "y": 216,
-      "w": 328,
-      "h": 216
-    },
-    "eat0-left": {
-      "x": 1312,
-      "y": 216,
-      "w": 328,
-      "h": 216
-    },
-    "eat1-left": {
-      "x": 1640,
-      "y": 216,
-      "w": 328,
-      "h": 216
-    }
+ "image": "ammonite.png",
+ "frame_width": 124,
+ "frame_height": 93,
+ "ground_x": 41,
+ "ground_y": 85,
+ "animations": {
+  "stand": {
+   "row": 0,
+   "frames": 14,
+   "fps": 8,
+   "loop": true
   },
-  "animations": {
-    "stand": [
-      "stand"
-    ],
-    "swim": [
-      "swim0",
-      "swim1",
-      "swim2",
-      "swim1"
-    ],
-    "eat": [
-      "eat0",
-      "eat1"
-    ]
+  "breathe": {
+   "row": 1,
+   "frames": 12,
+   "fps": 7,
+   "loop": true
   },
-  "fps": {
-    "stand": 8,
-    "swim": 8,
-    "eat": 4
+  "swim": {
+   "row": 2,
+   "frames": 14,
+   "fps": 11,
+   "loop": true
+  },
+  "dash": {
+   "row": 3,
+   "frames": 10,
+   "fps": 15,
+   "loop": true
+  },
+  "glide": {
+   "row": 4,
+   "frames": 20,
+   "fps": 9,
+   "loop": true
+  },
+  "lie": {
+   "row": 5,
+   "frames": 12,
+   "fps": 9,
+   "loop": false
+  },
+  "sleep": {
+   "row": 6,
+   "frames": 12,
+   "fps": 5,
+   "loop": true
+  },
+  "attack1": {
+   "row": 7,
+   "frames": 14,
+   "fps": 14,
+   "loop": false
+  },
+  "attack2": {
+   "row": 8,
+   "frames": 18,
+   "fps": 12,
+   "loop": false
+  },
+  "eat": {
+   "row": 9,
+   "frames": 24,
+   "fps": 10,
+   "loop": false
+  },
+  "alert": {
+   "row": 10,
+   "frames": 20,
+   "fps": 10,
+   "loop": false
   }
+ }
 }

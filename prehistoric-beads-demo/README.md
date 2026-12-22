@@ -2,45 +2,56 @@
 
 **This is the free demo: 10 of the 122 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
 
-10 2D prehistoric assets that look like fuse-bead pixel art, drawn at 8x8 pixels per bead.
+10 prehistoric 2D pixel art assets, 815 frames, side view.
 
 | Category | Count | Assets |
 |---|---|---|
 | Dinosaurs | 2 | Triceratops, Velociraptor |
 | Animals | 2 | Dire Wolf, Ammonite |
 | People | 1 | Spear Hunter |
-| Plants | 2 | Ground Fern, Moss Cushion |
+| Plants | 2 | Ground Fern, Ginkgo Tree |
 | Props | 3 | Hide Tent, Dolmen, Dinosaur Skull |
 
 ## Files
 
-- `sheets/<category>/<asset>.png`: bead look, 8 px per bead. The top row faces right. Creatures and people have a second row facing left.
-- `small/<category>/<asset>.png`: the same drawing at 1 px per bead, without the bead shine, for low-resolution games.
-- `<asset>.json` next to each PNG: position of every frame (`x`, `y`, `w`, `h`), animations and suggested frames per second. Left-facing frames end in `-left`.
-- `gif/`: animation previews.
-- `manifest.json`: every asset with its category, size in beads and animations.
+- `sheets/<category>/<asset>.png`: one sheet per asset. Every row is one animation, every frame has the same size, transparent background.
+- `sheets/<category>/<asset>.json`: frame size, the point on the ground between the feet, and for each animation its row, frame count, speed and whether it loops.
+- `load_sheet.gd`: Godot 4 script that builds the animations from the JSON.
+
+Characters face right. Flip the sprite in your engine to face left.
 
 ## Animations
 
-| Kind | Animations |
+| Character | Animations |
 |---|---|
-| Walkers | `stand`, `run`, `jump`, `eat` |
-| Flyers and swimmers | `stand`, `fly` or `swim`, `eat` |
-| People | `stand`, `run`, `jump`, `act` (the character's own action) |
-| Plants, flowers, props | `idle`, some of them animated |
-| Tiles | `tile`, lava and water are animated |
+| Triceratops | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert` |
+| Velociraptor | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `sniff` |
+| Dire Wolf | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `sniff`, `howl` |
+| Ammonite | `stand`, `breathe`, `swim`, `dash`, `glide`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert` |
+| Spear Hunter | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert`, `act` |
 
-Frame order comes from the JSON: `run` plays run0, run1, run2, run1.
+`lie` is played once and leads into `sleep`. The attacks and the jump start and end in the standing pose. The jump is drawn with its height, so do not move the sprite up as well.
+Plants, flowers, props and icons have one animation, `idle`; some are a single picture. Lava and shallow water are animated tiles.
 
 ## Use in Godot 4
 
-1. Copy a sheet into your project. For `small/`, set the texture filter to Nearest.
-2. Add an AnimatedSprite2D, choose *Add frames from a Sprite Sheet*, and enter the number of columns and rows.
-3. All frames in a sheet have the same size, so the grid is even.
+1. Copy `sheets/` and `load_sheet.gd` into your project. Set the default texture filter to Nearest.
+2. Add an AnimatedSprite2D with this script:
 
-Other engines: slice the sheet by the frame size in the JSON. Creatures stand on the second bead from the bottom of the frame.
+```gdscript
+extends AnimatedSprite2D
 
-Tiles are 16x16 beads (128x128 px) and repeat without a seam. Backgrounds are 80x45 beads (640x360 px) and repeat left to right.
+func _ready() -> void:
+	var file := "res://sheets/dinosaurs/triceratops.json"
+	centered = false
+	sprite_frames = PrehistoricSheet.frames(file)
+	offset = PrehistoricSheet.ground_offset(file)
+	play("walk")
+```
+
+The JSON files are read while the game runs, so add `*.json` to the non-resource files in your export preset.
+
+Other engines: slice the sheet by the frame size in the JSON.
 
 ## Limits
 

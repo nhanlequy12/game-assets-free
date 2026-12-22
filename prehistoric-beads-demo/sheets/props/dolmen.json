@@ -1,19 +1,15 @@
 {
-  "image": "dolmen.png",
-  "frames": {
-    "idle": {
-      "x": 0,
-      "y": 0,
-      "w": 272,
-      "h": 208
-    }
-  },
-  "animations": {
-    "idle": [
-      "idle"
-    ]
-  },
-  "fps": {
-    "idle": 2
+ "image": "dolmen.png",
+ "frame_width": 70,
+ "frame_height": 55,
+ "ground_x": 37,
+ "ground_y": 47,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 1,
+   "fps": 1,
+   "loop": true
   }
+ }
 }

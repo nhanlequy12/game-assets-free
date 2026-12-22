@@ -1,113 +1,81 @@
 {
-  "image": "dire_wolf.png",
-  "frames": {
-    "stand": {
-      "x": 0,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "run0": {
-      "x": 320,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "run1": {
-      "x": 640,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "run2": {
-      "x": 960,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "jump": {
-      "x": 1280,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "eat0": {
-      "x": 1600,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "eat1": {
-      "x": 1920,
-      "y": 0,
-      "w": 320,
-      "h": 208
-    },
-    "stand-left": {
-      "x": 0,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    },
-    "run0-left": {
-      "x": 320,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    },
-    "run1-left": {
-      "x": 640,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    },
-    "run2-left": {
-      "x": 960,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    },
-    "jump-left": {
-      "x": 1280,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    },
-    "eat0-left": {
-      "x": 1600,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    },
-    "eat1-left": {
-      "x": 1920,
-      "y": 208,
-      "w": 320,
-      "h": 208
-    }
+ "image": "dire_wolf.png",
+ "frame_width": 109,
+ "frame_height": 78,
+ "ground_x": 34,
+ "ground_y": 70,
+ "animations": {
+  "stand": {
+   "row": 0,
+   "frames": 12,
+   "fps": 8,
+   "loop": true
   },
-  "animations": {
-    "stand": [
-      "stand"
-    ],
-    "run": [
-      "run0",
-      "run1",
-      "run2",
-      "run1"
-    ],
-    "jump": [
-      "jump"
-    ],
-    "eat": [
-      "eat0",
-      "eat1"
-    ]
+  "breathe": {
+   "row": 1,
+   "frames": 10,
+   "fps": 7,
+   "loop": true
   },
-  "fps": {
-    "stand": 8,
-    "run": 8,
-    "jump": 8,
-    "eat": 4
+  "walk": {
+   "row": 2,
+   "frames": 12,
+   "fps": 12,
+   "loop": true
+  },
+  "run": {
+   "row": 3,
+   "frames": 12,
+   "fps": 17,
+   "loop": true
+  },
+  "jump": {
+   "row": 4,
+   "frames": 12,
+   "fps": 12,
+   "loop": false
+  },
+  "lie": {
+   "row": 5,
+   "frames": 10,
+   "fps": 9,
+   "loop": false
+  },
+  "sleep": {
+   "row": 6,
+   "frames": 10,
+   "fps": 5,
+   "loop": true
+  },
+  "attack1": {
+   "row": 7,
+   "frames": 13,
+   "fps": 14,
+   "loop": false
+  },
+  "attack2": {
+   "row": 8,
+   "frames": 18,
+   "fps": 14,
+   "loop": false
+  },
+  "eat": {
+   "row": 9,
+   "frames": 22,
+   "fps": 10,
+   "loop": false
+  },
+  "sniff": {
+   "row": 10,
+   "frames": 16,
+   "fps": 9,
+   "loop": false
+  },
+  "howl": {
+   "row": 11,
+   "frames": 26,
+   "fps": 10,
+   "loop": false
   }
+ }
 }
