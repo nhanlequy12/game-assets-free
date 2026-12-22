@@ -1,0 +1,34 @@
+{
+  "image": "ground_fern.png",
+  "frames": {
+    "idle0": {
+      "x": 0,
+      "y": 0,
+      "w": 304,
+      "h": 192
+    },
+    "idle1": {
+      "x": 304,
+      "y": 0,
+      "w": 304,
+      "h": 192
+    },
+    "idle2": {
+      "x": 608,
+      "y": 0,
+      "w": 304,
+      "h": 192
+    }
+  },
+  "animations": {
+    "idle": [
+      "idle0",
+      "idle1",
+      "idle0",
+      "idle2"
+    ]
+  },
+  "fps": {
+    "idle": 3
+  }
+}

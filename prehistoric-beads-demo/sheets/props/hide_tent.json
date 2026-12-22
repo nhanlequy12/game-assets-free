@@ -1,0 +1,19 @@
+{
+  "image": "hide_tent.png",
+  "frames": {
+    "idle": {
+      "x": 0,
+      "y": 0,
+      "w": 272,
+      "h": 208
+    }
+  },
+  "animations": {
+    "idle": [
+      "idle"
+    ]
+  },
+  "fps": {
+    "idle": 2
+  }
+}

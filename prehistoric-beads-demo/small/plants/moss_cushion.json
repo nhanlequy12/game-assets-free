@@ -1,0 +1,19 @@
+{
+  "image": "moss_cushion.png",
+  "frames": {
+    "idle": {
+      "x": 0,
+      "y": 0,
+      "w": 28,
+      "h": 20
+    }
+  },
+  "animations": {
+    "idle": [
+      "idle"
+    ]
+  },
+  "fps": {
+    "idle": 8
+  }
+}
