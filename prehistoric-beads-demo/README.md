@@ -1,16 +1,19 @@
 # Prehistoric Beads
 
-**This is the free demo: 10 of the 122 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
+**This is the free demo: 15 of the 122 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
 
-10 prehistoric 2D pixel art assets, 815 frames, side view.
+15 prehistoric 2D pixel art assets, 834 frames, side view.
 
 | Category | Count | Assets |
 |---|---|---|
 | Dinosaurs | 2 | Triceratops, Velociraptor |
 | Animals | 2 | Dire Wolf, Ammonite |
 | People | 1 | Spear Hunter |
-| Plants | 2 | Ground Fern, Ginkgo Tree |
-| Props | 3 | Hide Tent, Dolmen, Dinosaur Skull |
+| Plants | 2 | Ground Fern, Conifer Sapling |
+| Flowers | 2 | Sunburst Daisy, Bell Flower |
+| Props | 2 | Hide Tent, Dolmen |
+| Icons | 2 | Meat on the Bone, Bone |
+| Tiles | 2 | Grass, Dirt |
 
 ## Files
 
@@ -66,4 +69,4 @@ The graphics, code and text in this pack were made with an AI model that wrote p
 
 ## Licence
 
-See `LICENSE.txt`.
+For trying out and for prototypes you do not publish. You may not remove the DEMO mark. You may not resell or share the files themselves, train AI on them, or use AI to copy them. See `LICENSE.txt`.

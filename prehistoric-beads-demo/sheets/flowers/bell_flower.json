@@ -1,0 +1,15 @@
+{
+ "image": "bell_flower.png",
+ "frame_width": 62,
+ "frame_height": 43,
+ "ground_x": 29,
+ "ground_y": 41,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 7,
+   "loop": true
+  }
+ }
+}

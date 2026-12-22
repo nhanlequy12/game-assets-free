@@ -1,0 +1,15 @@
+{
+ "image": "sunburst_daisy.png",
+ "frame_width": 49,
+ "frame_height": 44,
+ "ground_x": 26,
+ "ground_y": 41,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 8,
+   "fps": 7,
+   "loop": true
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "image": "icon_meat.png",
+ "frame_width": 32,
+ "frame_height": 28,
+ "ground_x": 14,
+ "ground_y": 29,
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 1,
+   "fps": 1,
+   "loop": true
+  }
+ }
+}

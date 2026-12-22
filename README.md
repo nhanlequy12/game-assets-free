@@ -5,7 +5,7 @@ Free samples and previews of my game asset packs. The full packs are sold separa
 | Pack | Try it | Status of the full pack |
 |---|---|---|
 | **Monsoon Elements**: pixel art effects from a rainy river village, 64x64, Godot 4 scenes + PNG | [Demo with 9 of the 49 effects, watermarked](monsoon-elements-demo) | Not released yet |
-| **Prehistoric Beads**: 122 pixel art assets with 47 fully animated dinosaurs, ice-age animals and people, plus plants, props, tiles and backgrounds | [Demo with 10 of the 122 assets, watermarked](prehistoric-beads-demo) | Not released yet |
+| **Prehistoric Beads**: 122 pixel art assets with 47 fully animated dinosaurs, ice-age animals and people, plus plants, props, tiles and backgrounds | [Demo with 15 of the 122 assets, watermarked](prehistoric-beads-demo) | Not released yet |
 | **Monsoon Village VFX 3D**: 12 toon effects for Godot 4: wave, lightning, bamboo, firecrackers, torch | [Previews](previews/monsoon-village-3d) | Not released yet |
 
 ![Prehistoric Beads](previews/prehistoric-beads/cover.png)
@@ -21,6 +21,10 @@ Free samples and previews of my game asset packs. The full packs are sold separa
 ## Licence
 
 Each folder has its own `LICENSE.txt`. The demo is for trying out and for prototypes you do not publish. Preview images are for viewing only.
+
+## No AI training, no AI copies
+
+You may not use anything in this repository, previews included, to train or guide an AI model, or give it to an AI tool to make copies, variations or look-alikes. Text and data mining rights are reserved. Full terms: [LICENSE.txt](LICENSE.txt).
 
 ## AI disclosure
 
