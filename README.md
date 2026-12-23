@@ -4,7 +4,9 @@ Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pi
 
 | Pack | Try it | Status of the full pack |
 |---|---|---|
-| **Monsoon Elements**: pixel art effects from a rainy river village, 64x64, Godot 4 scenes + PNG | [Demo with 9 of the 49 effects, watermarked](monsoon-elements-demo) | Not released yet |
+| **Monsoon Elements**: pixel art effects from a rainy river village, 64x64, Godot 4 scenes + PNG | [Demo with 9 of the 49 effects, watermarked](monsoon-elements-demo) | [On itch.io](https://liamle.itch.io/monsoon-elements-pixel-art-vfx) |
+| **Zodiac Ritual VFX 3D**: 24 effects drawn with threads of light for Godot 4, two for each star sign | [Demo with the 2 Capricorn effects](zodiac-ritual-demo) | Not released yet |
+| **Monsoon Sounds**: 54 sound effects and loops, WAV and OGG | [Demo with 6 of the 54 sounds](monsoon-sounds-demo) | Not released yet |
 | **Prehistoric Pixel Art Pack**: 127 pixel art assets with 47 fully animated dinosaurs, ice age animals and people, plus plants, props, tiles and 8 backgrounds | [Demo with 15 of the 127 assets, watermarked](prehistoric-pixel-art-demo) | Not released yet |
 | **Monsoon Village VFX 3D**: 12 toon effects for Godot 4: wave, lightning, bamboo, firecrackers, torch | [Previews](previews/monsoon-village-3d) | Not released yet |
 
@@ -14,7 +16,7 @@ Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pi
 
 ![Free demo effects](previews/monsoon-elements/free-demo.gif)
 
-![Monsoon Village VFX 3D](previews/monsoon-village-3d/cover.png)
+![Zodiac Ritual VFX 3D](previews/zodiac-ritual/bia.gif)
 
 ![Wave](previews/monsoon-village-3d/1-river_wave_slam.gif)
 
