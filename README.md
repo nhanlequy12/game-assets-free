@@ -16,6 +16,10 @@ Try the demo effects, animals and star sign in your browser: download the [playg
 
 ![VFX Playground](previews/playground/bia.gif)
 
+Monsoon Elements has a page of its own, with 9 effects and straw dummies to throw around: download [monsoon-elements-playground](monsoon-elements-playground) and open `index.html`.
+
+![Monsoon Elements Playground](previews/monsoon-elements-playground/bia.gif)
+
 ## Previews
 
 ![Prehistoric Pixel Art Pack](previews/prehistoric-pixel-art/bia.gif)

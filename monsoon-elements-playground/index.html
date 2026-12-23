@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monsoon Elements Playground</title>
+<meta name="description" content="Try 9 pixel art effects from Monsoon Elements on straw dummies in your browser, free.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" tabindex="0" role="img"></canvas>
+
+<header>
+  <h1>Monsoon Elements <span>Playground</span></h1>
+  <p id="hint" role="status">Loading</p>
+</header>
+<div class="switches">
+  <button id="auto" type="button" aria-pressed="false">Auto show</button>
+  <button id="sound" type="button" aria-pressed="false">Sound off</button>
+</div>
+<div id="combo" aria-hidden="true"><b></b><span>hit combo</span></div>
+
+<section class="deck" id="deck" aria-label="Effects">
+  <div class="top">
+    <p id="what" role="status"></p>
+    <div id="tabs" hidden></div>
+    <div class="offer"><span id="pitch"></span><a id="store" target="_blank" rel="noopener">Get the pack</a></div>
+  </div>
+  <div class="row">
+    <div id="bar"></div>
+  </div>
+  <footer>Made with AI: Claude wrote the code and the programs that draw the art. Demo art may not be used in published work or given to AI tools. <span>The village, farmer, straw dummies, sparks and shake are drawn for this page and are not in the pack.</span> Sounds: <a id="sfx" target="_blank" rel="noopener"></a></footer>
+</section>
+
+<noscript>This playground needs JavaScript.</noscript>
+<script src="data.js"></script>
+<script src="scene.js"></script>
+<script src="stages.js"></script>
+<script src="game.js"></script>
+<script src="play.js"></script>
+</body>
+</html>
