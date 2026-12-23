@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://zodiac_ritual/ritual.gd" id="1"]
+[ext_resource type="Texture2D" path="res://zodiac_ritual/capricorn/capricorn_ritual_loop_sheet.png" id="2"]
+[ext_resource type="Texture2D" path="res://zodiac_ritual/capricorn/capricorn_ritual_loop_emission.png" id="3"]
+[ext_resource type="Shader" path="res://zodiac_ritual/shaders/flipbook.gdshader" id="4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("4")
+shader_parameter/sheet = ExtResource("2")
+shader_parameter/emission = ExtResource("3")
+shader_parameter/frame = 0.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_2"]
+size = Vector2(6.4, 6.4)
+
+[sub_resource type="Animation" id="Animation_3"]
+length = 2.66667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Picture:material_override:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.0, 2.66667),
+"transitions": PackedFloat32Array(1.0, 1.0),
+"update": 0,
+"values": [0.0, 64.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4"]
+_data = {
+&"ritual": SubResource("Animation_3")
+}
+
+[node name="CapricornRitualLoopFlipbook" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Timeline" type="AnimationPlayer" parent="."]
+libraries/ = SubResource("AnimationLibrary_4")
+
+[node name="Picture" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 0)
+material_override = SubResource("ShaderMaterial_1")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_2")
