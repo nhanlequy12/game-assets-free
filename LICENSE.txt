@@ -1,6 +1,6 @@
 LICENCE FOR THIS REPOSITORY
 
-Copyright (c) 2026 nhanlequy12. All rights reserved.
+Copyright (c) 2026 Liam Le (nhanlequy12). All rights reserved.
 
 This covers everything here: images, animations, sounds, 3D files, source code,
 documents and previews. GitHub's terms let you view and fork a public repository

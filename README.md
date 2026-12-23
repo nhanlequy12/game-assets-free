@@ -1,6 +1,6 @@
-# Game Assets: free samples
+# Liam Le: free game asset samples
 
-Free samples and previews of my game asset packs. The full packs are sold separately and are not in this repository.
+Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pixel art and Godot 4. These are free samples and previews. The full packs are sold separately and are not in this repository.
 
 | Pack | Try it | Status of the full pack |
 |---|---|---|
