@@ -1,8 +1,10 @@
 # Prehistoric Pixel Art Pack
 
-**This is the free demo: 15 of the 122 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
+Made by Liam Le.
 
-15 prehistoric 2D pixel art assets, 834 frames, side view.
+**This is the free demo: 15 of the 127 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
+
+15 prehistoric 2D pixel art assets, 1,068 frames, side view.
 
 | Category | Count | Assets |
 |---|---|---|
@@ -27,11 +29,15 @@ Characters face right. Flip the sprite in your engine to face left.
 
 | Character | Animations |
 |---|---|
-| Triceratops | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert` |
-| Velociraptor | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `sniff` |
-| Dire Wolf | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `sniff`, `howl` |
-| Ammonite | `stand`, `breathe`, `swim`, `dash`, `glide`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert` |
-| Spear Hunter | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert`, `act` |
+| Triceratops | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert`, `hurt`, `bleed`, `death` |
+| Velociraptor | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `sniff`, `hurt`, `bleed`, `death` |
+| Dire Wolf | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `sniff`, `howl`, `hurt`, `bleed`, `death` |
+| Ammonite | `stand`, `breathe`, `swim`, `dash`, `glide`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert`, `hurt`, `bleed`, `death` |
+| Spear Hunter | `stand`, `breathe`, `walk`, `run`, `jump`, `lie`, `sleep`, `attack1`, `attack2`, `eat`, `alert`, `act`, `hurt`, `bleed`, `death` |
+
+`hurt`, `bleed` and `death` start from the standing pose. The flyers' `death` starts from `fly` and falls to the ground. `death` ends lying still: hold its last frame.
+
+**Blood is only in `bleed`.** `hurt` and `death` have none, so a game without blood can leave that one row out. There are no organs or severed limbs. The child is never wounded and never dies: it has a mild `hurt` (it stumbles, sits and gets up) and `run_away` instead.
 
 `lie` is played once and leads into `sleep`. The attacks and the jump start and end in the standing pose. The jump is drawn with its height, so do not move the sprite up as well.
 Plants, flowers, props and icons have one animation, `idle`; some are a single picture. Lava and shallow water are animated tiles.

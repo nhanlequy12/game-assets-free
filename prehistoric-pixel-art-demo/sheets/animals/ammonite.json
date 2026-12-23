@@ -1,9 +1,9 @@
 {
  "image": "ammonite.png",
  "frame_width": 124,
- "frame_height": 93,
+ "frame_height": 101,
  "ground_x": 41,
- "ground_y": 85,
+ "ground_y": 93,
  "animations": {
   "stand": {
    "row": 0,
@@ -69,6 +69,24 @@
    "row": 10,
    "frames": 20,
    "fps": 10,
+   "loop": false
+  },
+  "hurt": {
+   "row": 11,
+   "frames": 8,
+   "fps": 14,
+   "loop": false
+  },
+  "bleed": {
+   "row": 12,
+   "frames": 14,
+   "fps": 8,
+   "loop": true
+  },
+  "death": {
+   "row": 13,
+   "frames": 28,
+   "fps": 11,
    "loop": false
   }
  }

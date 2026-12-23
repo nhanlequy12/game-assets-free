@@ -1,8 +1,8 @@
 {
  "image": "triceratops.png",
- "frame_width": 124,
+ "frame_width": 129,
  "frame_height": 79,
- "ground_x": 39,
+ "ground_x": 44,
  "ground_y": 69,
  "animations": {
   "stand": {
@@ -69,6 +69,24 @@
    "row": 10,
    "frames": 14,
    "fps": 9,
+   "loop": false
+  },
+  "hurt": {
+   "row": 11,
+   "frames": 8,
+   "fps": 14,
+   "loop": false
+  },
+  "bleed": {
+   "row": 12,
+   "frames": 14,
+   "fps": 8,
+   "loop": true
+  },
+  "death": {
+   "row": 13,
+   "frames": 22,
+   "fps": 12,
    "loop": false
   }
  }

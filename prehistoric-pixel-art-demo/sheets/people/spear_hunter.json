@@ -1,7 +1,7 @@
 {
  "image": "spear_hunter.png",
  "frame_width": 67,
- "frame_height": 55,
+ "frame_height": 57,
  "ground_x": 30,
  "ground_y": 51,
  "animations": {
@@ -76,6 +76,24 @@
    "frames": 16,
    "fps": 10,
    "loop": true
+  },
+  "hurt": {
+   "row": 12,
+   "frames": 8,
+   "fps": 14,
+   "loop": false
+  },
+  "bleed": {
+   "row": 13,
+   "frames": 14,
+   "fps": 8,
+   "loop": true
+  },
+  "death": {
+   "row": 14,
+   "frames": 26,
+   "fps": 12,
+   "loop": false
   }
  }
 }

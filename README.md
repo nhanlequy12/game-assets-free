@@ -5,12 +5,12 @@ Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pi
 | Pack | Try it | Status of the full pack |
 |---|---|---|
 | **Monsoon Elements**: pixel art effects from a rainy river village, 64x64, Godot 4 scenes + PNG | [Demo with 9 of the 49 effects, watermarked](monsoon-elements-demo) | Not released yet |
-| **Prehistoric Pixel Art Pack**: 122 pixel art assets with 47 fully animated dinosaurs, ice-age animals and people, plus plants, props, tiles and backgrounds | [Demo with 15 of the 122 assets, watermarked](prehistoric-pixel-art-demo) | Not released yet |
+| **Prehistoric Pixel Art Pack**: 127 pixel art assets with 47 fully animated dinosaurs, ice age animals and people, plus plants, props, tiles and 8 backgrounds | [Demo with 15 of the 127 assets, watermarked](prehistoric-pixel-art-demo) | Not released yet |
 | **Monsoon Village VFX 3D**: 12 toon effects for Godot 4: wave, lightning, bamboo, firecrackers, torch | [Previews](previews/monsoon-village-3d) | Not released yet |
 
-![Prehistoric Pixel Art Pack](previews/prehistoric-pixel-art/cover.png)
+![Prehistoric Pixel Art Pack](previews/prehistoric-pixel-art/bia.gif)
 
-![Monsoon Elements, village effects](previews/monsoon-elements/village.gif)
+![Monsoon Elements, one frame of each effect](previews/monsoon-elements/overview.png)
 
 ![Free demo effects](previews/monsoon-elements/free-demo.gif)
 

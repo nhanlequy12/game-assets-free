@@ -1,8 +1,8 @@
 {
  "image": "dire_wolf.png",
- "frame_width": 109,
+ "frame_width": 111,
  "frame_height": 78,
- "ground_x": 34,
+ "ground_x": 36,
  "ground_y": 70,
  "animations": {
   "stand": {
@@ -75,6 +75,24 @@
    "row": 11,
    "frames": 26,
    "fps": 10,
+   "loop": false
+  },
+  "hurt": {
+   "row": 12,
+   "frames": 8,
+   "fps": 14,
+   "loop": false
+  },
+  "bleed": {
+   "row": 13,
+   "frames": 14,
+   "fps": 8,
+   "loop": true
+  },
+  "death": {
+   "row": 14,
+   "frames": 26,
+   "fps": 12,
    "loop": false
   }
  }

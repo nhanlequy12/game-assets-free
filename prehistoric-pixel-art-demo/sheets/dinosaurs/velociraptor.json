@@ -1,9 +1,9 @@
 {
  "image": "velociraptor.png",
- "frame_width": 117,
- "frame_height": 69,
- "ground_x": 58,
- "ground_y": 62,
+ "frame_width": 128,
+ "frame_height": 75,
+ "ground_x": 69,
+ "ground_y": 68,
  "animations": {
   "stand": {
    "row": 0,
@@ -69,6 +69,24 @@
    "row": 10,
    "frames": 16,
    "fps": 9,
+   "loop": false
+  },
+  "hurt": {
+   "row": 11,
+   "frames": 8,
+   "fps": 14,
+   "loop": false
+  },
+  "bleed": {
+   "row": 12,
+   "frames": 14,
+   "fps": 8,
+   "loop": true
+  },
+  "death": {
+   "row": 13,
+   "frames": 22,
+   "fps": 12,
    "loop": false
   }
  }
