@@ -1,6 +1,10 @@
 * -text
 dist/monsoon-sfx.zip filter=lfs diff=lfs merge=lfs -text
-*.wav filter=lfs diff=lfs merge=lfs -text
+products/**/*.wav filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 dist/prehistoric-pixel-art.zip filter=lfs diff=lfs merge=lfs -text
+dist/zodiac-vfx-3d*.zip filter=lfs diff=lfs merge=lfs -text
+products/zodiac-vfx-3d/**/*.bin filter=lfs diff=lfs merge=lfs -text
+products/zodiac-vfx-3d/**/*.glb filter=lfs diff=lfs merge=lfs -text
+products/zodiac-vfx-3d/**/*_sheet.png filter=lfs diff=lfs merge=lfs -text
