@@ -30,18 +30,19 @@ Monsoon Sounds is a pack of 54 sound effects for games, set in a river village i
 - A manifest.json with the length, loudness and loop flag of every file
 - Download: 19 MB zip
 - Price: from $4.99, free demo available
-- Hear the 6 demo sounds in your browser, together with the effects they were made for: https://liamle.itch.io/monsoon-elements-pixel-art-vfx
+- Hear the 6 demo sounds in your browser: https://liamle.itch.io/monsoon-elements-pixel-art-vfx
 - Store page: https://liamle.itch.io/monsoon-sounds-sfx-pack
 - Details: https://nhanlequy12.github.io/game-assets-free/monsoon-sounds/
 
 ## Prehistoric Pixel Art Pack
 
-The Prehistoric Pixel Art Pack is a set of side-view game sprites with 47 animated dinosaurs, ice age animals and Stone Age people.
+The Prehistoric Pixel Art Pack is a set of side-view game sprites with 63 animated dinosaurs, ice age animals and Stone Age people.
 
-- 127 assets, 9,933 frames, 2D side view, facing right
-- 20 dinosaurs, 15 other prehistoric animals, 12 people: 678 animations, 14 or 15 each
+- 143 assets, 29,150 frames, 2D side view, facing right
+- 36 dinosaurs, 15 other prehistoric animals, 12 people: 908 animations, 14 or 15 each
 - 20 plants, 10 flowers, 20 props, 10 icons, 12 ground tiles (32x32)
 - 8 layered backgrounds (640x360, 5 or 6 layers each) that repeat sideways for parallax scrolling
+- Smooth motion: characters move at 15 to 44 frames a second
 - PNG sprite sheets with transparent background, plus a JSON file with frame size, speed and ground point
 - Godot 4 script that cuts the sheets into ready animations
 - Scale: a person is about 36 px tall, the T. rex about 118 px long
