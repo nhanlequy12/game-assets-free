@@ -4,7 +4,7 @@ Made by Liam Le.
 
 **This is the free demo: 15 of the 143 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
 
-15 prehistoric 2D pixel art assets, 2,371 frames, side view.
+15 prehistoric 2D pixel art assets, 2,425 frames, side view.
 
 | Category | Count | Assets |
 |---|---|---|

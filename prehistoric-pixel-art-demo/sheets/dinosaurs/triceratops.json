@@ -1,10 +1,10 @@
 {
  "image": "triceratops.png",
- "frame_width": 130,
- "frame_height": 79,
- "columns": 31,
+ "frame_width": 151,
+ "frame_height": 81,
+ "columns": 27,
  "ground_x": 44,
- "ground_y": 69,
+ "ground_y": 70,
  "animations": {
   "stand": {
    "row": 0,
@@ -19,73 +19,73 @@
    "loop": true
   },
   "walk": {
-   "row": 3,
+   "row": 4,
    "frames": 24,
    "fps": 24,
    "loop": true
   },
   "run": {
-   "row": 4,
+   "row": 5,
    "frames": 20,
    "fps": 28,
    "loop": true
   },
   "jump": {
-   "row": 5,
+   "row": 6,
    "frames": 23,
    "fps": 24,
    "loop": false
   },
   "lie": {
-   "row": 6,
+   "row": 7,
    "frames": 19,
    "fps": 18,
    "loop": false
   },
   "sleep": {
-   "row": 7,
+   "row": 8,
    "frames": 30,
    "fps": 15,
    "loop": true
   },
   "attack1": {
-   "row": 8,
-   "frames": 23,
+   "row": 10,
+   "frames": 45,
    "fps": 28,
    "loop": false
   },
   "attack2": {
-   "row": 9,
-   "frames": 27,
-   "fps": 26,
+   "row": 12,
+   "frames": 47,
+   "fps": 28,
    "loop": false
   },
   "eat": {
-   "row": 10,
+   "row": 14,
    "frames": 43,
    "fps": 18,
    "loop": false
   },
   "alert": {
-   "row": 12,
+   "row": 16,
    "frames": 27,
    "fps": 18,
    "loop": false
   },
   "hurt": {
-   "row": 13,
+   "row": 17,
    "frames": 15,
    "fps": 28,
    "loop": false
   },
   "bleed": {
-   "row": 14,
+   "row": 18,
    "frames": 42,
    "fps": 24,
    "loop": true
   },
   "death": {
-   "row": 16,
+   "row": 20,
    "frames": 43,
    "fps": 24,
    "loop": false

@@ -50,8 +50,8 @@
   },
   "attack1": {
    "row": 8,
-   "frames": 23,
-   "fps": 28,
+   "frames": 29,
+   "fps": 30,
    "loop": false
   },
   "attack2": {
