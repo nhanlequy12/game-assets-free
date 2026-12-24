@@ -66,26 +66,32 @@
    "fps": 20,
    "loop": false
   },
-  "sniff": {
+  "roar": {
    "row": 12,
+   "frames": 55,
+   "fps": 30,
+   "loop": false
+  },
+  "sniff": {
+   "row": 14,
    "frames": 31,
    "fps": 18,
    "loop": false
   },
   "hurt": {
-   "row": 13,
+   "row": 15,
    "frames": 15,
    "fps": 28,
    "loop": false
   },
   "bleed": {
-   "row": 14,
+   "row": 16,
    "frames": 42,
    "fps": 24,
    "loop": true
   },
   "death": {
-   "row": 16,
+   "row": 18,
    "frames": 43,
    "fps": 24,
    "loop": false

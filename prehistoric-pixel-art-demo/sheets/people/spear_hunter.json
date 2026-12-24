@@ -1,10 +1,10 @@
 {
  "image": "spear_hunter.png",
  "frame_width": 68,
- "frame_height": 56,
- "columns": 51,
+ "frame_height": 59,
+ "columns": 55,
  "ground_x": 31,
- "ground_y": 51,
+ "ground_y": 54,
  "animations": {
   "stand": {
    "row": 0,
@@ -72,26 +72,32 @@
    "fps": 20,
    "loop": false
   },
-  "act": {
+  "roar": {
    "row": 11,
+   "frames": 55,
+   "fps": 28,
+   "loop": false
+  },
+  "act": {
+   "row": 12,
    "frames": 32,
    "fps": 20,
    "loop": true
   },
   "hurt": {
-   "row": 12,
+   "row": 13,
    "frames": 15,
    "fps": 28,
    "loop": false
   },
   "bleed": {
-   "row": 13,
+   "row": 14,
    "frames": 42,
    "fps": 24,
    "loop": true
   },
   "death": {
-   "row": 14,
+   "row": 15,
    "frames": 51,
    "fps": 24,
    "loop": false

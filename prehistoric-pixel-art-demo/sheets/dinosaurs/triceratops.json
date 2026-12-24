@@ -72,20 +72,26 @@
    "fps": 18,
    "loop": false
   },
-  "hurt": {
+  "roar": {
    "row": 17,
+   "frames": 61,
+   "fps": 28,
+   "loop": false
+  },
+  "hurt": {
+   "row": 20,
    "frames": 15,
    "fps": 28,
    "loop": false
   },
   "bleed": {
-   "row": 18,
+   "row": 21,
    "frames": 42,
    "fps": 24,
    "loop": true
   },
   "death": {
-   "row": 20,
+   "row": 23,
    "frames": 43,
    "fps": 24,
    "loop": false
