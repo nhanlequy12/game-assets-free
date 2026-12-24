@@ -1,92 +1,93 @@
 {
  "image": "velociraptor.png",
- "frame_width": 128,
+ "frame_width": 129,
  "frame_height": 75,
+ "columns": 31,
  "ground_x": 69,
  "ground_y": 68,
  "animations": {
   "stand": {
    "row": 0,
-   "frames": 12,
-   "fps": 8,
+   "frames": 36,
+   "fps": 24,
    "loop": true
   },
   "breathe": {
-   "row": 1,
-   "frames": 10,
-   "fps": 7,
+   "row": 2,
+   "frames": 30,
+   "fps": 21,
    "loop": true
   },
   "walk": {
-   "row": 2,
-   "frames": 12,
-   "fps": 12,
+   "row": 3,
+   "frames": 24,
+   "fps": 24,
    "loop": true
   },
   "run": {
-   "row": 3,
-   "frames": 10,
-   "fps": 14,
+   "row": 4,
+   "frames": 20,
+   "fps": 28,
    "loop": true
   },
   "jump": {
-   "row": 4,
-   "frames": 12,
-   "fps": 12,
+   "row": 5,
+   "frames": 23,
+   "fps": 24,
    "loop": false
   },
   "lie": {
-   "row": 5,
-   "frames": 10,
-   "fps": 9,
+   "row": 6,
+   "frames": 19,
+   "fps": 18,
    "loop": false
   },
   "sleep": {
-   "row": 6,
-   "frames": 10,
-   "fps": 5,
+   "row": 7,
+   "frames": 30,
+   "fps": 15,
    "loop": true
   },
   "attack1": {
-   "row": 7,
-   "frames": 12,
-   "fps": 14,
+   "row": 8,
+   "frames": 23,
+   "fps": 28,
    "loop": false
   },
   "attack2": {
-   "row": 8,
-   "frames": 14,
-   "fps": 14,
+   "row": 9,
+   "frames": 27,
+   "fps": 28,
    "loop": false
   },
   "eat": {
-   "row": 9,
-   "frames": 22,
-   "fps": 10,
+   "row": 10,
+   "frames": 43,
+   "fps": 20,
    "loop": false
   },
   "sniff": {
-   "row": 10,
-   "frames": 16,
-   "fps": 9,
+   "row": 12,
+   "frames": 31,
+   "fps": 18,
    "loop": false
   },
   "hurt": {
-   "row": 11,
-   "frames": 8,
-   "fps": 14,
+   "row": 13,
+   "frames": 15,
+   "fps": 28,
    "loop": false
   },
   "bleed": {
-   "row": 12,
-   "frames": 14,
-   "fps": 8,
+   "row": 14,
+   "frames": 42,
+   "fps": 24,
    "loop": true
   },
   "death": {
-   "row": 13,
-   "frames": 22,
-   "fps": 12,
+   "row": 16,
+   "frames": 43,
+   "fps": 24,
    "loop": false
   }
  }

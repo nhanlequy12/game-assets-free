@@ -2,13 +2,14 @@
  "image": "hide_tent.png",
  "frame_width": 67,
  "frame_height": 68,
+ "columns": 24,
  "ground_x": 35,
  "ground_y": 62,
  "animations": {
   "idle": {
    "row": 0,
-   "frames": 8,
-   "fps": 7,
+   "frames": 24,
+   "fps": 21,
    "loop": true
   }
  }

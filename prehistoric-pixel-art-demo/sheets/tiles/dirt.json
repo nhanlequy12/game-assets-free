@@ -2,6 +2,7 @@
  "image": "dirt.png",
  "frame_width": 32,
  "frame_height": 32,
+ "columns": 1,
  "ground_x": 0,
  "ground_y": 0,
  "animations": {

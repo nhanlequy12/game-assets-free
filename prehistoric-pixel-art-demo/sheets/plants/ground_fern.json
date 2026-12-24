@@ -2,13 +2,14 @@
  "image": "ground_fern.png",
  "frame_width": 59,
  "frame_height": 29,
+ "columns": 24,
  "ground_x": 29,
  "ground_y": 24,
  "animations": {
   "idle": {
    "row": 0,
-   "frames": 8,
-   "fps": 7,
+   "frames": 24,
+   "fps": 21,
    "loop": true
   }
  }

@@ -14,6 +14,7 @@ static func _read(json_path: String) -> Dictionary:
 static func frames(json_path: String) -> SpriteFrames:
 	var data := _read(json_path)
 	var sheet: Texture2D = load(json_path.get_base_dir().path_join(data.image))
+	var columns := int(data.columns)
 	var out := SpriteFrames.new()
 	out.remove_animation(&"default")
 	for anim: String in data.animations:
@@ -24,7 +25,7 @@ static func frames(json_path: String) -> SpriteFrames:
 		for i in int(a.frames):
 			var piece := AtlasTexture.new()
 			piece.atlas = sheet
-			piece.region = Rect2(i * data.frame_width, a.row * data.frame_height, data.frame_width, data.frame_height)
+			piece.region = Rect2(i % columns * data.frame_width, (int(a.row) + i / columns) * data.frame_height, data.frame_width, data.frame_height)
 			out.add_frame(anim, piece)
 	return out
 

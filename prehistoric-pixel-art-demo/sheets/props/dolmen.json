@@ -2,6 +2,7 @@
  "image": "dolmen.png",
  "frame_width": 70,
  "frame_height": 55,
+ "columns": 1,
  "ground_x": 37,
  "ground_y": 47,
  "animations": {

@@ -2,13 +2,14 @@
  "image": "conifer_sapling.png",
  "frame_width": 40,
  "frame_height": 55,
+ "columns": 24,
  "ground_x": 20,
  "ground_y": 49,
  "animations": {
   "idle": {
    "row": 0,
-   "frames": 8,
-   "fps": 7,
+   "frames": 24,
+   "fps": 21,
    "loop": true
   }
  }

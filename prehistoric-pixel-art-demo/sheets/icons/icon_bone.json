@@ -2,6 +2,7 @@
  "image": "icon_bone.png",
  "frame_width": 32,
  "frame_height": 31,
+ "columns": 1,
  "ground_x": 16,
  "ground_y": 29,
  "animations": {

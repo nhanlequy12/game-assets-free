@@ -1,98 +1,99 @@
 {
  "image": "dire_wolf.png",
- "frame_width": 111,
- "frame_height": 78,
- "ground_x": 36,
- "ground_y": 70,
+ "frame_width": 113,
+ "frame_height": 81,
+ "columns": 36,
+ "ground_x": 37,
+ "ground_y": 71,
  "animations": {
   "stand": {
    "row": 0,
-   "frames": 12,
-   "fps": 8,
+   "frames": 36,
+   "fps": 24,
    "loop": true
   },
   "breathe": {
    "row": 1,
-   "frames": 10,
-   "fps": 7,
+   "frames": 30,
+   "fps": 21,
    "loop": true
   },
   "walk": {
    "row": 2,
-   "frames": 12,
-   "fps": 12,
+   "frames": 24,
+   "fps": 24,
    "loop": true
   },
   "run": {
    "row": 3,
-   "frames": 12,
-   "fps": 17,
+   "frames": 24,
+   "fps": 34,
    "loop": true
   },
   "jump": {
    "row": 4,
-   "frames": 12,
-   "fps": 12,
+   "frames": 23,
+   "fps": 24,
    "loop": false
   },
   "lie": {
    "row": 5,
-   "frames": 10,
-   "fps": 9,
+   "frames": 19,
+   "fps": 18,
    "loop": false
   },
   "sleep": {
    "row": 6,
-   "frames": 10,
-   "fps": 5,
+   "frames": 30,
+   "fps": 15,
    "loop": true
   },
   "attack1": {
    "row": 7,
-   "frames": 13,
-   "fps": 14,
+   "frames": 25,
+   "fps": 28,
    "loop": false
   },
   "attack2": {
    "row": 8,
-   "frames": 18,
-   "fps": 14,
+   "frames": 35,
+   "fps": 28,
    "loop": false
   },
   "eat": {
    "row": 9,
-   "frames": 22,
-   "fps": 10,
+   "frames": 43,
+   "fps": 20,
    "loop": false
   },
   "sniff": {
-   "row": 10,
-   "frames": 16,
-   "fps": 9,
+   "row": 11,
+   "frames": 31,
+   "fps": 18,
    "loop": false
   },
   "howl": {
-   "row": 11,
-   "frames": 26,
-   "fps": 10,
+   "row": 12,
+   "frames": 51,
+   "fps": 20,
    "loop": false
   },
   "hurt": {
-   "row": 12,
-   "frames": 8,
-   "fps": 14,
+   "row": 14,
+   "frames": 15,
+   "fps": 28,
    "loop": false
   },
   "bleed": {
-   "row": 13,
-   "frames": 14,
-   "fps": 8,
+   "row": 15,
+   "frames": 42,
+   "fps": 24,
    "loop": true
   },
   "death": {
-   "row": 14,
-   "frames": 26,
-   "fps": 12,
+   "row": 17,
+   "frames": 51,
+   "fps": 24,
    "loop": false
   }
  }

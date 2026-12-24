@@ -2,9 +2,9 @@
 
 Made by Liam Le.
 
-**This is the free demo: 15 of the 127 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
+**This is the free demo: 15 of the 143 assets, with a DEMO mark on every frame.** It is for trying out only, see `LICENSE.txt`.
 
-15 prehistoric 2D pixel art assets, 1,068 frames, side view.
+15 prehistoric 2D pixel art assets, 2,371 frames, side view.
 
 | Category | Count | Assets |
 |---|---|---|
@@ -19,8 +19,8 @@ Made by Liam Le.
 
 ## Files
 
-- `sheets/<category>/<asset>.png`: one sheet per asset. Every row is one animation, every frame has the same size, transparent background.
-- `sheets/<category>/<asset>.json`: frame size, the point on the ground between the feet, and for each animation its row, frame count, speed and whether it loops.
+- `sheets/<category>/<asset>.png`: one sheet per asset. Every animation starts on a new row; a long one goes on in the row below. Every frame has the same size, transparent background.
+- `sheets/<category>/<asset>.json`: frame size, `columns` (frames in a full row), the point on the ground between the feet, and for each animation its first row, frame count, speed and whether it loops. Frame `i` is in column `i % columns`, row `row + i / columns` rounded down.
 - `load_sheet.gd`: Godot 4 script that builds the animations from the JSON.
 
 Characters face right. Flip the sprite in your engine to face left.
@@ -37,10 +37,12 @@ Characters face right. Flip the sprite in your engine to face left.
 
 `hurt`, `bleed` and `death` start from the standing pose. The flyers' `death` starts from `fly` and falls to the ground. `death` ends lying still: hold its last frame.
 
-**Blood is only in `bleed`.** `hurt` and `death` have none, so a game without blood can leave that one row out. There are no organs or severed limbs. The child is never wounded and never dies: it has a mild `hurt` (it stumbles, sits and gets up) and `run_away` instead.
+**Blood is only in `bleed`.** `hurt` and `death` have none, so a game without blood can leave that one animation out. There are no organs or severed limbs. The child is never wounded and never dies: it has a mild `hurt` (it stumbles, sits and gets up) and `run_away` instead.
 
 `lie` is played once and leads into `sleep`. The attacks and the jump start and end in the standing pose. The jump is drawn with its height, so do not move the sprite up as well.
 Plants, flowers, props and icons have one animation, `idle`; some are a single picture. Lava and shallow water are animated tiles.
+
+Characters move at 15 to 44 frames a second, so they stay smooth in a game that runs at 60.
 
 ## Use in Godot 4
 
@@ -60,7 +62,7 @@ func _ready() -> void:
 
 The JSON files are read while the game runs, so add `*.json` to the non-resource files in your export preset.
 
-Other engines: slice the sheet by the frame size in the JSON.
+Other engines: slice the sheet by the frame size in the JSON, left to right and top to bottom. No sheet is wider than 4096 px.
 
 ## Limits
 
