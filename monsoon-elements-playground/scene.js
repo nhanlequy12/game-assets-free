@@ -37,29 +37,31 @@ function lightOf(color) {
   return c;
 }
 
-function makeScene(W, H, bank) {
+// plan: where things stand in a scene that is laid out by hand (src/monsoon/wide.js). Without it they follow the width.
+function makeScene(W, H, bank, plan) {
   const rnd = random(11), back = sheetOf(W, H), g = back.getContext("2d");
   const box = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); };
   const ground = bank - 22, horizon = ground - 6;
-  const moon = { x: Math.round(W * (W > 300 ? .6 : .56)), y: Math.round(Math.max(34, horizon * (W > 300 ? .27 : .4))), r: 14 };
+  const moon = plan ? plan.moon : { x: Math.round(W * (W > 300 ? .6 : .56)), y: Math.round(Math.max(34, horizon * (W > 300 ? .27 : .4))), r: 14 };
 
   // Sky, brighter towards the horizon and around the moon
   const sky = g.createImageData(W, H), ramp = SKY.map(rgb);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
     const halo = Math.exp(-Math.hypot(x - moon.x, (y - moon.y) * 1.15) / 34) * 3.4;
-    const v = Math.min(1, y / horizon) ** 1.9 * 5.4 + halo;
+    const v = plan ? plan.sky(x, y, horizon) : Math.min(1, y / horizon) ** 1.9 * 5.4 + halo;
     const c = ramp[Math.min(ramp.length - 1, Math.floor(v + BAYER[(y & 3) * 4 + (x & 3)]))];
     sky.data.set([...c, 255], (y * W + x) * 4);
   }
   g.putImageData(sky, 0, 0);
   const stars = Array.from({ length: Math.round(W * horizon / 1500) }, () => ({ x: rnd() * W | 0, y: rnd() * horizon * .6 | 0, p: rnd() * 6, b: rnd() < .2 }))
-    .filter(s => Math.hypot(s.x - moon.x, s.y - moon.y) > 34);
+    .filter(s => Math.hypot(s.x - moon.x, s.y - moon.y) > 34 && !plan?.clear(s));
   for (let y = -moon.r; y <= moon.r; y++) {
     const w = Math.round(Math.sqrt((moon.r + .4) ** 2 - y * y));
     box(moon.x - w, moon.y + y, w * 2, 1, "#f4e7c3");
     box(moon.x + w * .45, moon.y + y, w * .55, 1, "#fff8e2");
   }
-  for (const [x, y, w, h] of [[-8, -5, 6, 3], [-7, -2, 4, 2], [-2, 3, 7, 4], [-4, 5, 5, 2], [4, -8, 3, 2], [-10, 3, 3, 2]]) box(moon.x + x, moon.y + y, w, h, "#dccb9f");
+  for (const [x, y, w, h] of [[-8, -5, 6, 3], [-7, -2, 4, 2], [-2, 3, 7, 4], [-4, 5, 5, 2], [4, -8, 3, 2], [-10, 3, 3, 2]]) box(moon.x + x * moon.r / 14, moon.y + y * moon.r / 14, w * moon.r / 14, h * moon.r / 14, "#dccb9f");
+  plan?.clouds(box);
 
   // Limestone hills, one row behind the other, with mist at their feet
   const hills = (count, tall, base, body, edge, mist) => {
@@ -79,8 +81,8 @@ function makeScene(W, H, bank) {
     for (let y = 0; y < mist; y++) for (let x = 0; x < W; x++)
       if (y / mist * .8 > BAYER[(base - mist + y & 3) * 4 + (x & 3)]) box(x, base - mist + y, 1, 1, "#24535c");
   };
-  hills(W > 300 ? 8 : 4, Math.min(74, horizon * .5), horizon, "#174452", "#205561", 20);
-  hills(W > 300 ? 7 : 4, Math.min(44, horizon * .34), horizon + 3, "#0f3340", "#17434f", 12);
+  hills(plan ? 21 : W > 300 ? 8 : 4, Math.min(74, horizon * .5), horizon, "#174452", "#205561", 20);
+  hills(plan ? 18 : W > 300 ? 7 : 4, Math.min(44, horizon * .34), horizon + 3, "#0f3340", "#17434f", 12);
 
   // Far bank under the village
   box(0, horizon, W, H - horizon, "#0c2029");
@@ -146,15 +148,6 @@ function makeScene(W, H, bank) {
     return { l: x - 6, r: x + w + 6, y: wall + 1 };
   };
   const wide = W > 300;
-  palm(W * (wide ? .30 : .47), ground + 2, wide ? 62 : 70, 6, "#0d2f31", "#1c4d47");
-  palm(W * (wide ? .335 : .55), ground + 2, 46, -5, "#0d2f31", "#1c4d47");
-  palm(W * .965, ground + 2, 66, -8, "#0d2f31", "#1c4d47");
-  banana(W * (wide ? .36 : .52), ground + 3, 1);
-  const homes = wide ? [house(W * .06, 68, 24, .5), house(W * .47, 78, 26, .52), house(W * .76, 62, 23, .5)] : [house(6, 64, 24, .52), house(W - 74, 66, 24, .5)];
-  banana(W * (wide ? .235 : .02), ground + 4, .9);
-  banana(W * (wide ? .72 : .99), ground + 4, .85);
-  if (wide) banana(W * .93, ground + 4, 1);
-
   // Silk lanterns on lines from roof to roof
   const string = (x0, y0, x1, y1, sag, n) => {
     for (let x = Math.round(x0); x < x1; x++) {
@@ -166,13 +159,24 @@ function makeScene(W, H, bank) {
       lamps.push({ x: Math.round(x0 + (x1 - x0) * k), y: Math.round(y0 + (y1 - y0) * k + Math.sin(Math.PI * k) * sag), c: lamps.length % 4, p: rnd() * 6 });
     }
   };
-  if (wide) {
-    string(-4, homes[0].y - 10, homes[0].l + 4, homes[0].y, 5, 1);
-    string(homes[0].r - 4, homes[0].y, homes[1].l + 4, homes[1].y, 15, 5);
-    string(homes[1].r - 4, homes[1].y, homes[2].l + 4, homes[2].y, 9, 2);
-  } else {
-    string(homes[0].r - 4, homes[0].y, homes[1].l + 4, homes[1].y, 12, 3);
-    string(-4, homes[0].y - 66, W + 4, homes[0].y - 88, 26, 6);
+  if (plan) plan.village({ g, box, palm, banana, house, string, ground, lamps, windows });
+  else {
+    palm(W * (wide ? .30 : .47), ground + 2, wide ? 62 : 70, 6, "#0d2f31", "#1c4d47");
+    palm(W * (wide ? .335 : .55), ground + 2, 46, -5, "#0d2f31", "#1c4d47");
+    palm(W * .965, ground + 2, 66, -8, "#0d2f31", "#1c4d47");
+    banana(W * (wide ? .36 : .52), ground + 3, 1);
+    const homes = wide ? [house(W * .06, 68, 24, .5), house(W * .47, 78, 26, .52), house(W * .76, 62, 23, .5)] : [house(6, 64, 24, .52), house(W - 74, 66, 24, .5)];
+    banana(W * (wide ? .235 : .02), ground + 4, .9);
+    banana(W * (wide ? .72 : .99), ground + 4, .85);
+    if (wide) banana(W * .93, ground + 4, 1);
+    if (wide) {
+      string(-4, homes[0].y - 10, homes[0].l + 4, homes[0].y, 5, 1);
+      string(homes[0].r - 4, homes[0].y, homes[1].l + 4, homes[1].y, 15, 5);
+      string(homes[1].r - 4, homes[1].y, homes[2].l + 4, homes[2].y, 9, 2);
+    } else {
+      string(homes[0].r - 4, homes[0].y, homes[1].l + 4, homes[1].y, 12, 3);
+      string(-4, homes[0].y - 66, W + 4, homes[0].y - 88, 26, 6);
+    }
   }
 
   // Near bank: a trodden path, grass, stones and wooden piles against the river
@@ -194,13 +198,14 @@ function makeScene(W, H, bank) {
       f.fillRect(Math.round(x + lean * k * k), Math.round(y - i + Math.max(0, k - .7) * 14), Math.max(1, Math.round(w * (1 - k))), 1);
     }
   };
-  for (let i = 0; i < 17; i++) {
+  if (plan) plan.reeds(blade, rnd);
+  else for (let i = 0; i < 17; i++) {
     blade(rnd() * W * .09 - 3, H, H - bank + 4 + rnd() * 22, (rnd() - .35) * 26, 3);
     blade(W - rnd() * W * .08, H, H - bank + 4 + rnd() * 26, (rnd() - .65) * 26, 3);
   }
 
   const cloud = sheetOf(W * 2, 60), cg = cloud.getContext("2d");
-  for (let i = 0; i < 9; i++) {
+  for (let i = 0; i < (plan ? 0 : 9); i++) {
     const cx = rnd() * W * 2, cy = 8 + rnd() * 44, len = 40 + rnd() * 70;
     for (let y = -4; y <= 4; y++) for (let x = -len; x < len; x++) {
       const v = 1 - Math.abs(x / len) ** 1.5 - Math.abs(y / 4.5) + Math.sin(x * .13 + i) * .16;

@@ -419,7 +419,7 @@ function step(dt) {
 }
 function tick(at) {
   loopId = requestAnimationFrame(tick);
-  const dt = Math.min(.05, (at - last) / 1000 || 0);
+  const dt = clamp((at - last) / 1000 || 0, 0, .05); // after a hold-up the first frame can carry a time before `last`
   stats.frames++; stats.time += (at - last) / 1000 || 0;
   if (stats.time > 1) { stats.fps = stats.frames / stats.time; slow = stats.fps < 45 ? slow + 1 : 0; if (slow > 3) lean = true; stats.frames = stats.time = 0; }
   last = at;

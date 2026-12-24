@@ -67,6 +67,7 @@ fire = (e, x, y) => {
   queued = null;
   readyAt = real + (/lightning/.test(e.id) ? STORM_REST : REST);
   if (RULES[e.id].low) y = y > bank ? y : ground();
+  if (framed()) x = clamp(x, 32, W - 32); // whole effects only: a cut one would show where the page ends
   if (e.id === "thunder_orb") y = Math.min(y, bank - 62); // above their heads, so that it lifts them
   if (e.kind === "area") keep(effects, f => f.e !== e); // one shower at a time
   const before = effects.length;
@@ -108,10 +109,12 @@ village.step = function (dt) {
     d.burn -= dt;
     if (Math.random() < dt * 40 && sparks.length < PARTICLES) sparks.push({ x: d.x + between(-5, 5), y: d.cy + between(-6, 6), vx: 0, vy: -12, g: -50, life: .6, c: pick1(["#ee5a1c", "#ffa62b", "#5b5560", "#474350", "#36323c"]), big: true });
   }
+  glare *= Math.max(0, 1 - 11 * dt);
   plainStep.call(this, dt);
 };
 village.over = function (g, t) {
   plainOver.call(this, g, t);
+  drawGlare(g);
   if (this.dummies.some(d => d.land > bank)) for (const f of effects) drawPixel(g, f); // a dummy on its way to the river must not cover a DEMO mark
 };
 village.enter = function () { links.length = 0; queued = null; readyAt = 0; plainEnter.call(this); };
@@ -123,5 +126,7 @@ choose = i => {
   plainChoose(i);
   $("what").lastChild.textContent = RULES[tab.items[i].id].say;
 };
+resize();
+if (framed()) veil = 0; // the page around it is already there
 choose(chosen);
 hintNow();
