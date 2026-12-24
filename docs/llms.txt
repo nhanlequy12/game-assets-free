@@ -6,13 +6,16 @@
 
 Monsoon Elements is 49 animated pixel effects from a river village in the rainy season.
 
-- 49 effects, 677 frames, drawn at 64x64 on a transparent background
-- PNG sprite sheets at 1x and 2x, plus single frames
-- Three palettes: natural, purple and orange, green and teal
-- One Godot 4 scene per effect, with a hit signal. Tested in Godot 4.8.
-- Free demo: 9 effects
+- Contents: 49 effects, 677 frames
+- Frame size: 64x64 pixels, transparent background
+- Files: PNG sprite sheets at 1x and 2x, single frames, a manifest.json with frame times, hit frame, loop and pivot
+- Palettes: Natural, purple and orange, green and teal
+- Godot 4: One scene per effect with a hit signal, tested in Godot 4.8
+- Other engines: Any engine that reads PNG
+- Free demo: 9 effects, with a DEMO watermark
+- License: Commercial use, no credit required
 - Price: from $2.99, free demo available
-- Play the demo: https://liamle.itch.io/monsoon-elements-playground
+- Play the 9 demo effects in your browser: https://liamle.itch.io/monsoon-elements-pixel-art-vfx
 - Store page: https://liamle.itch.io/monsoon-elements-pixel-art-vfx
 - Details: https://nhanlequy12.github.io/game-assets-free/monsoon-elements/
 
@@ -27,7 +30,7 @@ Monsoon Sounds is a pack of 54 sound effects for games, set in a river village i
 - A manifest.json with the length, loudness and loop flag of every file
 - Download: 19 MB zip
 - Price: from $4.99, free demo available
-- Play the demo: https://liamle.itch.io/monsoon-elements-playground
+- Hear the 6 demo sounds in your browser, together with the effects they were made for: https://liamle.itch.io/monsoon-elements-pixel-art-vfx
 - Store page: https://liamle.itch.io/monsoon-sounds-sfx-pack
 - Details: https://nhanlequy12.github.io/game-assets-free/monsoon-sounds/
 

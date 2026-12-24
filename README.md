@@ -12,7 +12,7 @@ Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pi
 
 ## Playground
 
-Try 9 of the Monsoon Elements effects on straw dummies: download the [monsoon-elements-playground](monsoon-elements-playground) folder and open `index.html`. Every effect in it carries a DEMO mark.
+Try 9 of the Monsoon Elements effects on straw dummies [in your browser, at the top of the store page](https://liamle.itch.io/monsoon-elements-pixel-art-vfx). Offline: download the [monsoon-elements-playground](monsoon-elements-playground) folder and open `index.html`. Every effect in it carries a DEMO mark.
 
 ![Monsoon Elements Playground](previews/monsoon-elements-playground/bia.gif)
 
