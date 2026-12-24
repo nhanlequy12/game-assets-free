@@ -43,6 +43,5 @@ The Prehistoric Pixel Art Pack is a set of side-view game sprites with 47 animat
 - Godot 4 script that cuts the sheets into ready animations
 - Scale: a person is about 36 px tall, the T. rex about 118 px long
 - Price: from $9.99, free demo available
-- Play the demo: https://liamle.itch.io/vfx-playground
 - Store page: https://liamle.itch.io/prehistoric-pixel-art-pack
 - Details: https://nhanlequy12.github.io/game-assets-free/prehistoric-pixel-art-pack/

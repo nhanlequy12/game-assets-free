@@ -12,11 +12,7 @@ Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pi
 
 ## Playground
 
-Try the demo effects, animals and star sign in your browser: [VFX Playground](https://liamle.itch.io/vfx-playground) and [Monsoon Elements Playground](https://liamle.itch.io/monsoon-elements-playground). Offline: download the [playground](playground) folder and open `index.html`. Every picture in it carries a DEMO mark.
-
-![VFX Playground](previews/playground/bia.gif)
-
-Monsoon Elements has a page of its own, with 9 effects and straw dummies to throw around: download [monsoon-elements-playground](monsoon-elements-playground) and open `index.html`.
+Try 9 of the Monsoon Elements effects on straw dummies: download the [monsoon-elements-playground](monsoon-elements-playground) folder and open `index.html`. Every effect in it carries a DEMO mark.
 
 ![Monsoon Elements Playground](previews/monsoon-elements-playground/bia.gif)
 
