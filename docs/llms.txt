@@ -1,6 +1,6 @@
 # Liam Le
 
-> Liam Le makes asset packs for indie games: animated pixel art, 2D and 3D visual effects for Godot 4, and sound effects. Each pack keeps to one theme: a rainy river village in Monsoon Elements and Monsoon Sounds, dinosaurs and Stone Age people in the Prehistoric Pixel Art Pack and Prehistoric Creature Sounds, six elements in Elemental Spell VFX 3D, dark fantasy battles in Soulslike Combat Sounds, the twelve star signs in Zodiac Ritual VFX 3D. Every pack is made by programs written with Claude, an AI model, and no image or audio generator is used. Most packs have a free demo, so you can test them in your engine before buying.
+> Liam Le makes asset packs for indie games: animated pixel art, 2D and 3D visual effects for Godot 4, and sound effects. Each pack keeps to one theme: a rainy river village in Monsoon Elements and Monsoon Sounds, dinosaurs and Stone Age people in the Prehistoric Pixel Art Pack, six elements in Elemental Spell VFX 3D, dark fantasy battles in Soulslike Combat Sounds, the twelve star signs in Zodiac Ritual VFX 3D. Every pack is made by programs written with Claude, an AI model, and no image or audio generator is used. Most packs have a free demo, so you can test them in your engine before buying.
 
 ## Monsoon Elements
 
@@ -51,24 +51,6 @@ The Prehistoric Pixel Art Pack is a set of side-view game sprites with 63 animat
 - Play as four of the characters, with sound in your browser: https://liamle.itch.io/prehistoric-pixel-art-pack
 - Store page: https://liamle.itch.io/prehistoric-pixel-art-pack
 - Details: https://nhanlequy12.github.io/game-assets-free/prehistoric-pixel-art-pack/
-
-## Prehistoric Creature Sounds
-
-Prehistoric Creature Sounds is a pack of dinosaur, ice age animal and Stone Age people sound effects for games.
-
-- 311 sounds in 1,939 files. Every sound comes in 4 to 6 takes.
-- Every roar and call twice: near (dry) and far (echoing)
-- 36 dinosaurs, 15 other prehistoric animals, 12 people
-- For each: a roar or call, two attacks, hurt and death. Exceptions are under "Good to know".
-- Made from 106 recordings of real animals, people, wood and stone, all CC0 or public domain
-- Every file twice: WAV (48 kHz, 16-bit) and OGG Vorbis (quality 5), mono, 0.9 to 5.0 seconds
-- Timed to the animations of the Prehistoric Pixel Art Pack. Works without it too.
-- Godot 4 script that plays the right sound on the right frame
-- Download: 367 MB zip
-- Price: from $4.99, free demo available
-- Hear 28 of the sounds in your browser: https://liamle.itch.io/prehistoric-creature-sounds-dinosaur-sfx
-- Store page: https://liamle.itch.io/prehistoric-creature-sounds-dinosaur-sfx
-- Details: https://nhanlequy12.github.io/game-assets-free/prehistoric-creature-sounds/
 
 ## Elemental Spell VFX 3D
 
