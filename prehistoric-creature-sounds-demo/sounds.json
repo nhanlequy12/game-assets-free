@@ -1,0 +1,360 @@
+{
+ "triceratops": {
+  "name": "Triceratops",
+  "category": "dinosaurs",
+  "sounds": {
+   "roar": {
+    "start_frame": 15,
+    "fps": 28,
+    "hits_s": [],
+    "files": [
+     "triceratops_roar_1"
+    ],
+    "seconds": [
+     1.687
+    ],
+    "far_files": [
+     "triceratops_roar_far_1"
+    ],
+    "far_seconds": [
+     3.297
+    ]
+   },
+   "attack1": {
+    "start_frame": 15,
+    "fps": 28,
+    "hits_s": [
+     0.321
+    ],
+    "files": [
+     "triceratops_attack1_1"
+    ],
+    "seconds": [
+     1.603
+    ]
+   },
+   "attack2": {
+    "start_frame": 13,
+    "fps": 28,
+    "hits_s": [
+     0.286,
+     0.607
+    ],
+    "files": [
+     "triceratops_attack2_1"
+    ],
+    "seconds": [
+     1.771
+    ]
+   },
+   "hurt": {
+    "start_frame": 0,
+    "fps": 28,
+    "hits_s": [],
+    "files": [
+     "triceratops_hurt_1"
+    ],
+    "seconds": [
+     1.614
+    ]
+   },
+   "death": {
+    "start_frame": 0,
+    "fps": 24,
+    "hits_s": [
+     0.917
+    ],
+    "files": [
+     "triceratops_death_1"
+    ],
+    "seconds": [
+     2.908
+    ]
+   }
+  }
+ },
+ "velociraptor": {
+  "name": "Velociraptor",
+  "category": "dinosaurs",
+  "sounds": {
+   "roar": {
+    "start_frame": 5,
+    "fps": 30,
+    "hits_s": [],
+    "files": [
+     "velociraptor_roar_1"
+    ],
+    "seconds": [
+     1.611
+    ],
+    "far_files": [
+     "velociraptor_roar_far_1"
+    ],
+    "far_seconds": [
+     3.158
+    ]
+   },
+   "attack1": {
+    "start_frame": 9,
+    "fps": 30,
+    "hits_s": [
+     0.167
+    ],
+    "files": [
+     "velociraptor_attack1_1"
+    ],
+    "seconds": [
+     1.119
+    ]
+   },
+   "attack2": {
+    "start_frame": 5,
+    "fps": 28,
+    "hits_s": [
+     0.286
+    ],
+    "files": [
+     "velociraptor_attack2_1"
+    ],
+    "seconds": [
+     1.292
+    ]
+   },
+   "hurt": {
+    "start_frame": 0,
+    "fps": 28,
+    "hits_s": [],
+    "files": [
+     "velociraptor_hurt_1"
+    ],
+    "seconds": [
+     0.981
+    ]
+   },
+   "death": {
+    "start_frame": 0,
+    "fps": 24,
+    "hits_s": [
+     0.75
+    ],
+    "files": [
+     "velociraptor_death_1"
+    ],
+    "seconds": [
+     1.948
+    ]
+   }
+  }
+ },
+ "dire_wolf": {
+  "name": "Dire Wolf",
+  "category": "animals",
+  "sounds": {
+   "howl": {
+    "start_frame": 13,
+    "fps": 20,
+    "hits_s": [],
+    "files": [
+     "dire_wolf_howl_1"
+    ],
+    "seconds": [
+     1.801
+    ],
+    "far_files": [
+     "dire_wolf_howl_far_1"
+    ],
+    "far_seconds": [
+     3.291
+    ]
+   },
+   "attack1": {
+    "start_frame": 5,
+    "fps": 30,
+    "hits_s": [
+     0.233,
+     0.367,
+     0.533
+    ],
+    "files": [
+     "dire_wolf_attack1_1"
+    ],
+    "seconds": [
+     1.518
+    ]
+   },
+   "attack2": {
+    "start_frame": 8,
+    "fps": 28,
+    "hits_s": [
+     0.321,
+     0.464
+    ],
+    "files": [
+     "dire_wolf_attack2_1"
+    ],
+    "seconds": [
+     1.652
+    ]
+   },
+   "hurt": {
+    "start_frame": 0,
+    "fps": 28,
+    "hits_s": [],
+    "files": [
+     "dire_wolf_hurt_1"
+    ],
+    "seconds": [
+     1.148
+    ]
+   },
+   "death": {
+    "start_frame": 0,
+    "fps": 24,
+    "hits_s": [
+     1.25
+    ],
+    "files": [
+     "dire_wolf_death_1"
+    ],
+    "seconds": [
+     2.704
+    ]
+   }
+  }
+ },
+ "ammonite": {
+  "name": "Ammonite",
+  "category": "animals",
+  "sounds": {
+   "attack1": {
+    "start_frame": 7,
+    "fps": 28,
+    "hits_s": [
+     0.143,
+     0.286
+    ],
+    "files": [
+     "ammonite_attack1_1"
+    ],
+    "seconds": [
+     1.011
+    ]
+   },
+   "attack2": {
+    "start_frame": 7,
+    "fps": 24,
+    "hits_s": [
+     0.125
+    ],
+    "files": [
+     "ammonite_attack2_1"
+    ],
+    "seconds": [
+     1.145
+    ]
+   },
+   "hurt": {
+    "start_frame": 0,
+    "fps": 28,
+    "hits_s": [],
+    "files": [
+     "ammonite_hurt_1"
+    ],
+    "seconds": [
+     1.031
+    ]
+   },
+   "death": {
+    "start_frame": 0,
+    "fps": 22,
+    "hits_s": [
+     1.636,
+     1.955,
+     2.182
+    ],
+    "files": [
+     "ammonite_death_1"
+    ],
+    "seconds": [
+     2.994
+    ]
+   }
+  }
+ },
+ "spear_hunter": {
+  "name": "Spear Hunter",
+  "category": "people",
+  "sounds": {
+   "roar": {
+    "start_frame": 13,
+    "fps": 28,
+    "hits_s": [
+     1.0
+    ],
+    "files": [
+     "spear_hunter_roar_1"
+    ],
+    "seconds": [
+     1.584
+    ],
+    "far_files": [
+     "spear_hunter_roar_far_1"
+    ],
+    "far_seconds": [
+     3.1
+    ]
+   },
+   "attack1": {
+    "start_frame": 9,
+    "fps": 28,
+    "hits_s": [
+     0.107
+    ],
+    "files": [
+     "spear_hunter_attack1_1"
+    ],
+    "seconds": [
+     0.961
+    ]
+   },
+   "attack2": {
+    "start_frame": 11,
+    "fps": 28,
+    "hits_s": [
+     0.143
+    ],
+    "files": [
+     "spear_hunter_attack2_1"
+    ],
+    "seconds": [
+     1.186
+    ]
+   },
+   "hurt": {
+    "start_frame": 0,
+    "fps": 28,
+    "hits_s": [],
+    "files": [
+     "spear_hunter_hurt_1"
+    ],
+    "seconds": [
+     1.12
+    ]
+   },
+   "death": {
+    "start_frame": 0,
+    "fps": 24,
+    "hits_s": [
+     0.833,
+     1.333
+    ],
+    "files": [
+     "spear_hunter_death_1"
+    ],
+    "seconds": [
+     2.541
+    ]
+   }
+  }
+ }
+}

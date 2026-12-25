@@ -8,6 +8,7 @@ Liam Le makes 2D and 3D asset packs for indie games, with a focus on animated pi
 | **Zodiac Ritual VFX 3D**: 24 effects drawn with threads of light for Godot 4, two for each star sign | [Demo with the 2 Capricorn effects](zodiac-ritual-demo) | Not released yet |
 | **Monsoon Sounds**: 54 sound effects and loops, WAV and OGG | [Demo with 6 of the 54 sounds](monsoon-sounds-demo) | [On itch.io](https://liamle.itch.io/monsoon-sounds-sfx-pack) |
 | **Prehistoric Pixel Art Pack**: 143 pixel art assets with 63 fully animated dinosaurs, ice age animals and people, plus plants, props, tiles and 8 backgrounds | [Demo with 15 of the 143 assets, watermarked](prehistoric-pixel-art-demo) | [On itch.io](https://liamle.itch.io/prehistoric-pixel-art-pack) |
+| **Prehistoric Creature Sounds**: 1,939 sound files for 63 dinosaurs, ice age animals and people, WAV and OGG | [Demo with 28 sounds of 5 characters](prehistoric-creature-sounds-demo) | Not released yet |
 | **Monsoon Village VFX 3D**: 12 toon effects for Godot 4: wave, lightning, bamboo, firecrackers, torch | [Previews](previews/monsoon-village-3d) | Not released yet |
 
 ## Playground
@@ -38,4 +39,4 @@ You may not use anything in this repository, previews included, to train or guid
 
 ## AI disclosure
 
-The graphics, code and text in these packs were made with AI: an AI model wrote the programs that draw every frame and build every mesh. No image generator was used.
+The graphics, code and text in these packs were made with AI: an AI model wrote the programs that draw every frame and build every mesh. No image generator was used. The sounds in Prehistoric Creature Sounds are cut and mixed by such programs from real CC0 and public domain recordings.
