@@ -1,6 +1,6 @@
 # Liam Le
 
-> Liam Le makes asset packs for indie games: animated pixel art, 2D and 3D visual effects for Godot 4, and sound effects. Each pack keeps to one theme: a rainy river village in Monsoon Elements and Monsoon Sounds, dinosaurs and Stone Age people in the Prehistoric Pixel Art Pack, the twelve star signs in Zodiac Ritual VFX 3D. Every pack is made by programs written with Claude, an AI model, and no image or audio generator is used. These packs have a free demo, so you can test them in your engine before buying.
+> Liam Le makes asset packs for indie games: animated pixel art, 2D and 3D visual effects for Godot 4, and sound effects. Each pack keeps to one theme: a rainy river village in Monsoon Elements and Monsoon Sounds, dinosaurs and Stone Age people in the Prehistoric Pixel Art Pack, six elements in Elemental Spell VFX 3D, dark fantasy battles in Soulslike Combat Sounds, the twelve star signs in Zodiac Ritual VFX 3D. Every pack is made by programs written with Claude, an AI model, and no image or audio generator is used. Most packs have a free demo, so you can test them in your engine before buying.
 
 ## Monsoon Elements
 
@@ -30,7 +30,7 @@ Monsoon Sounds is a pack of 54 sound effects for games, set in a river village i
 - A manifest.json with the length, loudness and loop flag of every file
 - Download: 19 MB zip
 - Price: from $4.99, free demo available
-- Hear the 6 demo sounds in your browser: https://liamle.itch.io/monsoon-elements-pixel-art-vfx
+- Hear the 6 demo sounds in your browser: https://liamle.itch.io/monsoon-sounds-sfx-pack
 - Store page: https://liamle.itch.io/monsoon-sounds-sfx-pack
 - Details: https://nhanlequy12.github.io/game-assets-free/monsoon-sounds/
 
@@ -38,8 +38,8 @@ Monsoon Sounds is a pack of 54 sound effects for games, set in a river village i
 
 The Prehistoric Pixel Art Pack is a set of side-view game sprites with 63 animated dinosaurs, ice age animals and Stone Age people.
 
-- 143 assets, 29,150 frames, 2D side view, facing right
-- 36 dinosaurs, 15 other prehistoric animals, 12 people: 908 animations, 14 or 15 each
+- 143 assets, 33,042 frames, 2D side view, facing right
+- 36 dinosaurs, 15 other prehistoric animals, 12 people: 962 animations, 14 to 16 each
 - 20 plants, 10 flowers, 20 props, 10 icons, 12 ground tiles (32x32)
 - 8 layered backgrounds (640x360, 5 or 6 layers each) that repeat sideways for parallax scrolling
 - Smooth motion: characters move at 15 to 44 frames a second
@@ -47,5 +47,38 @@ The Prehistoric Pixel Art Pack is a set of side-view game sprites with 63 animat
 - Godot 4 script that cuts the sheets into ready animations
 - Scale: a person is about 36 px tall, the T. rex about 118 px long
 - Price: from $9.99, free demo available
+- Play as four of the characters in your browser: https://liamle.itch.io/prehistoric-pixel-art-pack
 - Store page: https://liamle.itch.io/prehistoric-pixel-art-pack
 - Details: https://nhanlequy12.github.io/game-assets-free/prehistoric-pixel-art-pack/
+
+## Elemental Spell VFX 3D
+
+Elemental Spell VFX 3D is a pack of 24 visual effects for Godot 4: fire, storm, earth, water, wind and plant, with a projectile, an impact, an aura and an area effect for each.
+
+- 24 effects, 24 scenes, each with a demo scene
+- 18 loop until you stop them, 6 play once
+- 66 meshes (GLB), 21 flipbook sheets, 25 data textures, 40 shaders
+- One script: play(), stop(), a finished signal, and settings for size, speed, brightness and light
+- Files: 94 MB before zipping
+- Godot 4.8, Forward+
+- Price: from $1.99
+- Try four of the effects in a small game in your browser: https://liamle.itch.io/elemental-spell-vfx-3d
+- Store page: https://liamle.itch.io/elemental-spell-vfx-3d
+- Details: https://nhanlequy12.github.io/game-assets-free/elemental-spell-vfx-3d/
+
+## Soulslike Combat Sounds
+
+Soulslike Combat Sounds is a pack of dark fantasy sound effects and boss music for soulslike and action RPG games.
+
+- 90 sounds in 686 files, 23 minutes of audio. What you hear most has the most takes: 20 for a footstep, 16 for a swing or a hit, 10 for a parry.
+- 15 bosses, each with a voice of its own: a roar and a cry of pain
+- Boss music in three parts, in three versions: phase 1, the change, phase 2
+- 8 of the sounds are seamless loops, three versions each
+- Every file twice: WAV (48 kHz, 24-bit) and OGG Vorbis (quality 6)
+- Godot 4 script that picks the takes and joins the music, with a demo scene
+- Made from 56 CC0 recordings and sound computed by code. Every recording is listed with a link.
+- Download: 255 MB zip
+- Price: from $6.99, free demo available
+- Hear 12 of the sounds in your browser: https://liamle.itch.io/soulslike-combat-sounds-dark-fantasy-sfx
+- Store page: https://liamle.itch.io/soulslike-combat-sounds-dark-fantasy-sfx
+- Details: https://nhanlequy12.github.io/game-assets-free/soulslike-combat-sounds/
