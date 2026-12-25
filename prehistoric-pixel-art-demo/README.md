@@ -71,7 +71,7 @@ Other engines: slice the sheet by the frame size in the JSON, left to right and 
 - Sizes are chosen for readability, not for scientific scale between species.
 - Species from different periods are in one pack.
 - Not tested inside Unity or GameMaker.
-- No sound in this download. Matching roars, attacks and cries are a separate pack, Prehistoric Creature Sounds: https://liamle.itch.io/prehistoric-creature-sounds-dinosaur-sfx
+- No sound in this demo. The full pack comes with 1,939 matching sound files. You can hear 28 of them in the game on the store page.
 
 ## AI disclosure
 
